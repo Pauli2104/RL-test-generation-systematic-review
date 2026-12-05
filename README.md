@@ -6,7 +6,7 @@ reinforcement-learning and preference-based post-training of large language mode
 **Question.** Which feedback sources drive post-training of LLM test generators, which comparative effects are
 reported, how test-artefact gains relate to downstream outcomes, and whether the evidence supports a meta-analysis.
 
-**Main results.** 37 included studies (search of seven sources, 29 November 2026). 34 used reinforcement learning;
+**Main results.** 37 included studies (search of seven sources, up to November 2026). 34 used reinforcement learning;
 automated verification supplied the primary reward in 31 and direct human feedback in one. Eight studies reported
 twelve contrasts (+1.9 to +42.0 percentage points) that could not be pooled because constructs, comparators and
 evaluation units differed and paired uncertainty was not reported; they are shown in a descriptive forest plot
