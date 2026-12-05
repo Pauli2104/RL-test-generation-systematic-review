@@ -1,0 +1,38 @@
+id,alg_family,feedback_category,A1_same_base_comparator,A2_matched_sft_control,A3_eval_independent_of_reward,A4_leakage_addressed,A5_variance_or_repeated_runs,A6_compute_parity,A7_downstream_outcome,A8_reward_gaming_analysis,A9_artefacts_available,A10_peer_reviewed,coding_source
+S01,Policy-gradient RL,Learned RM on automated labels,Y,N,U,U,N,U,N,N,U,Y,abstract
+S02,Policy-gradient RL,Automated verification,Y,U,U,U,U,U,Y,N,U,Y,abstract
+S03,Policy-gradient RL,Automated verification,U,U,U,U,U,U,N,N,U,Y,abstract
+S04,Policy-gradient RL,Automated verification,N,U,Y,U,U,U,Y,N,U,Y,abstract
+S05,Policy-gradient RL,Automated verification,Y,N,U,U,Y,U,Y,N,U,Y,full text (prior extraction)
+S06,Policy-gradient RL,Direct human feedback,Y,N,U,U,Y,U,N,N,U,Y,abstract
+S07,Policy-gradient RL,Learned RM on automated labels,N,N,U,U,U,U,Y,N,U,Y,abstract
+S08,Policy-gradient RL,Automated verification,N,N,U,U,U,U,N,N,U,Y,abstract
+S09,Policy-gradient RL,Automated verification,N,U,U,U,U,U,N,N,U,Y,abstract
+S11,Policy-gradient RL,Automated verification,N,U,U,U,U,U,N,N,U,Y,abstract
+S12,Policy-gradient RL,Automated verification,N,Y,U,U,U,U,Y,Y,U,Y,abstract
+S13,Policy-gradient RL,Learned RM on automated labels,N,U,U,Y,U,U,Y,N,U,Y,abstract
+S14,Policy-gradient RL,Automated verification,N,N,U,U,U,U,Y,N,U,Y,abstract
+S15,Policy-gradient RL,Automated verification,N,Y,U,U,Y,U,Y,N,U,Y,full text (prior extraction)
+S16,Feedback-filtered SFT,Automated verification,N,N,U,U,U,U,Y,N,U,Y,abstract
+S17,Policy-gradient RL,Automated verification,Y,Y,Y,U,N,U,Y,Y,U,Y,full text (prior extraction)
+S18,Policy-gradient RL,Automated verification,Y,U,U,U,U,U,Y,N,Y,N,abstract
+S19,Policy-gradient RL,Automated verification,Y,U,U,U,U,U,Y,N,U,N,abstract
+S20,Policy-gradient RL,Automated verification,U,U,U,U,U,U,U,N,Y,N,abstract
+S21,Offline preference optimisation,Automated verification,N,N,U,U,U,U,N,N,U,N,abstract
+S22,Policy-gradient RL,Automated verification,N,N,U,U,U,U,N,N,U,Y,abstract
+S23,Policy-gradient RL,Automated verification,N,N,U,U,U,U,Y,Y,U,N,abstract
+S24,Policy-gradient RL,Expert demonstrations,Y,Y,U,U,N,U,Y,N,U,N,full text (prior extraction)
+S25,Policy-gradient RL,Automated verification,N,N,U,U,U,U,Y,Y,U,N,abstract
+S26,Policy-gradient RL,Automated verification,Y,N,Y,U,Y,U,Y,Y,Y,Y,full text (prior extraction)
+S27,Policy-gradient RL,Automated verification,N,Y,U,U,U,U,Y,N,U,N,abstract
+S28,Policy-gradient RL,Automated verification,N,N,U,U,U,U,Y,N,U,N,abstract
+S29,Policy-gradient RL,Not reported,Y,N,U,U,U,U,Y,N,U,N,abstract
+S30,Offline preference optimisation,Automated verification,N,N,Y,U,U,U,Y,N,U,N,abstract
+S31,Policy-gradient RL,Automated verification,Y,N,Y,Y,U,U,N,Y,U,N,full text (prior extraction)
+S32,Policy-gradient RL,Automated verification,Y,N,Y,Y,Y,U,Y,Y,U,N,abstract
+S33,Policy-gradient RL,Automated verification,U,U,U,U,U,U,Y,N,U,N,abstract
+S34,Policy-gradient RL,Automated verification,N,Y,U,U,U,U,N,N,U,N,abstract
+S35,Policy-gradient RL,Automated verification,Y,N,Y,U,U,U,Y,Y,Y,N,full text (prior extraction)
+S36,Policy-gradient RL,Automated verification,Y,N,U,U,U,U,Y,Y,U,N,abstract
+S37,Policy-gradient RL,Automated verification,N,N,U,U,U,U,N,N,U,N,abstract
+S38,Policy-gradient RL,Automated verification,U,U,U,U,U,U,N,N,Y,N,abstract

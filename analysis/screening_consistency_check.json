@@ -1,0 +1,85 @@
+{
+ "label": "R1 vs AI-assisted proposals (non-independent, non-blinded); NOT inter-rater reliability",
+ "n": 196,
+ "observed_agreement": 0.9694,
+ "expected_agreement": 0.6733,
+ "kappa": 0.9063,
+ "kappa_bootstrap95": [
+  0.8238,
+  0.9713
+ ],
+ "matrix_R1_rows_AI_cols": {
+  "include": {
+   "include": 36,
+   "exclude": 0,
+   "unclear": 1
+  },
+  "exclude": {
+   "include": 1,
+   "exclude": 154,
+   "unclear": 1
+  },
+  "unclear": {
+   "include": 0,
+   "exclude": 3,
+   "unclear": 0
+  }
+ },
+ "reason_code_agreement_among_both_excluded": "146/154",
+ "evidence_basis": {
+  "Exported abstract": 161,
+  "External publication/abstract checked": 7,
+  "Abstract; full-text adjudication needed": 2,
+  "Title/metadata only": 26
+ },
+ "disagreements": [
+  {
+   "rid": "R0258",
+   "title": "HARVEST: Hardware Assertion Reinforcement and Verification Strategy",
+   "R1": "include",
+   "AI": "unclear",
+   "AI_notes": "Full text required: RL-style rewards and prompt refinement are described, but whether assertion-generating LLM weights are updated is not established.",
+   "basis": "Abstract; full-text adjudication needed"
+  },
+  {
+   "rid": "R0631",
+   "title": "RL–LLMfuzzer: reinforcement learning–guided dual–model differential fuzzing for compiler testing",
+   "R1": "unclear",
+   "AI": "exclude",
+   "AI_notes": "E4: The method uses a multi-armed-bandit prompt scheduler with LLM-based fuzzing, not RL updates to LLM weights; publisher full text checked.",
+   "basis": "External publication/abstract checked"
+  },
+  {
+   "rid": "R0638",
+   "title": "LLM-RLFuzz: An Intelligent Fuzzing Framework for IoT Protocol",
+   "R1": "unclear",
+   "AI": "exclude",
+   "AI_notes": "E4: LLM creates protocol seeds; RL optimizes fuzzing mutation strategies rather than LLM parameters.",
+   "basis": "External publication/abstract checked"
+  },
+  {
+   "rid": "R0645",
+   "title": "LLM-Augmented Reinforcement Learning for Scalable Web GUI Testing",
+   "R1": "unclear",
+   "AI": "exclude",
+   "AI_notes": "E4: LLM augments GUI-state/clickability inference while deep RL trains the GUI explorer, not the LLM.",
+   "basis": "External publication/abstract checked"
+  },
+  {
+   "rid": "R0840",
+   "title": "An Iterative Test-and-Repair Framework for Competitive Code Generation",
+   "R1": "exclude",
+   "AI": "unclear",
+   "AI_notes": "Full text required: shared Fixer/Auditor model learns to generate tests, but the abstract does not establish qualifying RL/preference post-training of the test role.",
+   "basis": "Abstract; full-text adjudication needed"
+  },
+  {
+   "rid": "R0860",
+   "title": "CVeDRL: An Efficient Code Verifier via Difficulty-aware Reinforcement Learning",
+   "R1": "exclude",
+   "AI": "include",
+   "AI_notes": "I2–I3: Difficulty-aware RL trains a code-verifier language model to generate unit tests; reports branch coverage and test pass results.",
+   "basis": "Exported abstract"
+  }
+ ]
+}

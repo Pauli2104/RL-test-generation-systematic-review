@@ -1,0 +1,13 @@
+study_id,study,pool,metric_level,construct,metric,unit_of_analysis,comparator,baseline_pct,posttrained_pct,n,n_reported,note
+S26,CURE (7B),vs_base,proxy,Test validity,Unit-test accuracy (mean of 5 benchmarks),generated test cases per problem (n not reported),Base Qwen2.5-7B-Instruct,27.3,60.0,,N,means of 26.5/35.8/28.6/26.7/18.9 -> 54.8/79.4/57.7/62.6/45.6
+S35,ExecCritic,vs_base,proxy,Test validity,Reproduction-test Base-to-Gold success,SWE-bench Verified issues,Base Qwen test agent,22.2,62.2,500,Y,same 500 issues for both arms (paired)
+S32,Oracle-conversion GRPO,vs_base,proxy,Test validity,Full-test correctness,TC-Bench evaluation tasks,Base Qwen3.5-9B,28.59,42.54,142,Y,mean of 3 training runs; same 142 tasks (paired)
+S02,GRPO-SMu,vs_base,proxy,Test validity,Golden-RTL test pass rate,benchmark designs (n not reported),Baseline 7B,15.7,33.3,,N,+17.6 pp stated
+S05,R1-Fuzz,vs_base,proxy,Input validity (fuzzing),Valid targeted input (pass@1),coverage-slicing questions (n not reported),Base Qwen2.5-7B,8.0,50.0,,N,full-text extraction
+S17,UTRL,vs_base,downstream,Fault discrimination,Best-of-32 code accuracy using generated tests,TACO problems,Base Qwen3-4B,9.8,14.9,945,Y,same 945 problems (paired)
+S32,Oracle-conversion GRPO,vs_base,downstream,Fault discrimination,Effective full kill (mutants detected),TC-Bench evaluation tasks,Base Qwen3.5-9B,12.23,14.15,142,Y,mean of 3 training runs; same tasks (paired)
+S35,ExecCritic,vs_base,downstream,Task-level quality outcome,SWE-bench Verified resolved rate,SWE-bench Verified issues,No-test baseline,61.2,72.6,500,Y,comparator is a no-test workflow rather than the untrained tester
+S24,Pentest-R1,vs_base,downstream,Task-level quality outcome,AutoPenBench task success,AutoPenBench tasks,Base DeepSeek-R1-Qwen3-8B,3.0,24.2,33,Y,pass@3; Cybench 7.5->15.0 (n=40) in sensitivity
+S17,UTRL,vs_sft,downstream,Fault discrimination,Best-of-32 code accuracy using generated tests,TACO problems,SFT Qwen3-4B,11.7,14.9,945,Y,same problems (paired)
+S24,Pentest-R1,vs_sft,downstream,Task-level quality outcome,AutoPenBench task success,AutoPenBench tasks,SFT checkpoint,3.0,24.2,33,Y,
+S34,CHORUS,vs_sft,proxy,Test validity,CVDP-ECov agentic Pass@1,benchmark tasks (n not reported),LLM4Cov SFT checkpoint,69.2,85.5,,N,

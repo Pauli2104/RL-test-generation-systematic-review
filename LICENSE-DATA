@@ -1,0 +1,29 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 The authors of "Rewarded, Not Verified: What Reinforcement-Learning-Trained Test Generators Really Improve"
+
+The data files in this repository are licensed under the Creative Commons
+Attribution 4.0 International License:
+
+  analysis/*.csv, analysis/*.json, analysis/*.txt, analysis/*.xlsx,
+  analysis/tables/, screening/
+
+You are free to share (copy and redistribute the material in any medium or
+format) and adapt (remix, transform and build upon the material) for any
+purpose, even commercially, provided that you give appropriate credit, provide
+a link to the licence, and indicate if changes were made. You may do so in any
+reasonable manner, but not in any way that suggests the licensor endorses you
+or your use. No additional restrictions: you may not apply legal terms or
+technological measures that legally restrict others from doing anything the
+licence permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: please cite the article "Rewarded, Not Verified: What
+Reinforcement-Learning-Trained Test Generators Really Improve - A Systematic
+Review" and this repository.
+
+Bibliographic metadata (titles, venues, identifiers) in the record files was
+obtained from the searched databases; abstracts and author lists have been
+removed. The licence covers the authors' screening decisions, codes,
+extractions, appraisals and derived tables.

@@ -1,0 +1,390 @@
+\documentclass[sn-basic]{sn-jnl}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx,multirow,amsmath,amssymb,amsfonts,amsthm,mathrsfs,xcolor,textcomp,manyfoot,booktabs,array,longtable,xurl}
+\raggedbottom
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\LTcapwidth}{\linewidth}
+\setlength{\tabcolsep}{3pt}
+
+\begin{document}
+\title[Supplementary Information]{Supplementary Information --- Rewarded, Not Verified: What Reinforcement-Learning-Trained Test Generators Really Improve. A Systematic Review}
+\author*[1]{\fnm{[First]} \sur{[Author]}}\email{[corresponding email]}
+\author[1]{\fnm{[Second]} \sur{[Author]}}
+\affil*[1]{\orgdiv{[Department]}, \orgname{[Institution]}, \orgaddress{\city{[City]}, \country{[Country]}}}
+\abstract{This supplement documents the search, the study register, the extracted contrasts and their definitions, the appraisal ledger, the screening and citation-search record, the screening consistency check, the protocol and its amendment, the synthesis decision gate, the certainty assessment, the SWiM and PRISMA 2020 crosswalks, the limitations of the review process and the replication package. Every table is generated from the analysis files released with the article. Search date: 29 November 2026.}
+\keywords{Supplementary information, PRISMA 2020, SWiM, GRADE, reproducibility}
+\maketitle
+
+\section*{S0 Review process}
+Title-and-abstract screening, extraction and appraisal were performed by one reviewer with AI assistance; screening was not duplicated, and seven of the 37 included studies were extracted from full texts and 30 from their abstracts. The stability of the screening decisions was examined with a non-independent AI consistency check, and every discordant record was adjudicated by the first author (S7). The numerical contrasts are descriptions of the values reported by the primary studies rather than effect estimates with reconstructible standard errors (S4, S9). These features of the review process are discussed as threats to validity in main \S5.5 and S13.
+
+\section*{S1 Search documentation and database yield}
+Seven sources were searched on 29 November 2026 (Table~\ref{tab:src}). Re-running the merge and pre-screening scripts reproduces 903 records, 16 duplicates, 887 distinct records, 691 rule-based exclusions and 196 forwarded records. The 16 collapsed records include two IEEE conference/journal versions with distinct DOIs and two arXiv records with different identifiers, whose study-versus-report relationships require source verification.
+
+\begin{table}[h]
+\caption{Records retrieved per source (29 November 2026).}\label{tab:src}
+\footnotesize
+\begin{tabular}{@{}lr@{}}
+\toprule Source & Records\\ \midrule
+IEEE Xplore & 619\\
+Springer Nature Link & 126\\
+arXiv & 125\\
+ACM Digital Library & 20\\
+Scopus & 10\\
+Taylor \& Francis Online & 2\\
+Wiley Online Library & 1\\
+\midrule Total & 903\\ Duplicates removed & 16\\ Distinct records screened & 887\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Export anomalies.} The recorded strings specify 2019--2027, but the restriction cannot be assumed to have been enforced uniformly: IEEE Xplore returned two records labelled 2018, Scopus eight labelled 2027 (probably forthcoming issue years), and both Taylor \& Francis records carry an invalid volume year of 5187 although their online publication dates are 12 and 14 July 2026. None was included. The Springer Nature export contains no abstracts (124 of 126 Springer-associated deduplicated records have none after merging); 99 of these were excluded by the automated screen on titles alone, which motivates the audit sample described in S7. The Taylor \& Francis export likewise lacks abstracts. The Scopus yield of ten records is narrow and should be checked against the platform search history. The arXiv export combines API and search-form records, whose identifiers and versions were retained for deduplication.
+
+\paragraph{Citation searching.} Backward and forward citation searching of all 37 included studies through the Semantic Scholar Graph API on 2026-11-29 yielded 1,009 unique new candidates, of which 26 passed the concept screen. Reference lists were unavailable for 12 seeds, citations for 8, and 2 calls failed after retries; these reference lists were not inspected manually, which is reported as a limitation.
+
+\section*{S2 Database-specific search strings}
+The strings below are reproduced exactly as recorded (identical to Appendix~A of the main article).
+
+\medskip
+\input{appendix_search.tex}
+
+\section*{S3 Study register}
+\footnotesize
+\begin{longtable}{@{}L{0.05\linewidth}L{0.25\linewidth}L{0.13\linewidth}L{0.08\linewidth}L{0.09\linewidth}L{0.11\linewidth}L{0.07\linewidth}L{0.09\linewidth}@{}}
+\caption{Included-study register ($k=37$). PG-RL, policy-gradient RL; Offline PO, offline preference optimisation; Learned RM (auto), learned reward model trained on automated labels; Basis, evidence used for coding. $^{\dagger}$Dual-role coder/tester design checked against Amendment~1 (S8). S10 (HARVEST) was removed and S38 (CVeDRL) added by author adjudication on 30 November 2026; identifiers are not renumbered.}\label{tab:s1}\\
+\toprule ID & Study & Task & Family & Algorithm & Feedback & Peer rev. & Basis\\ \midrule \endfirsthead
+\toprule ID & Study & Task & Family & Algorithm & Feedback & Peer rev. & Basis\\ \midrule \endhead
+S01 & RLSQM \citep{s01} & Unit tests & PG-RL & PPO & Learned RM (auto) & Yes & abstract\\
+S02 & GRPO-SMu \citep{s02} & Hardware tests & PG-RL & GRPO & Automated & Yes & abstract\\
+S03 & SLT test-program LLM \citep{s03} & Hardware tests & PG-RL & Other RL & Automated & Yes & abstract\\
+S04 & Teaching Llamas to Test \citep{s04} & Hardware tests & PG-RL & GRPO & Automated & Yes & abstract\\
+S05 & R1-Fuzz \citep{s05} & Fuzzing & PG-RL & GRPO & Automated & Yes & full text\\
+S06 & HITL-RL test cases \citep{s06} & Test cases (requirements) & PG-RL & Other RL & Human & Yes & abstract\\
+S07 & GPTFuzzer (WAF) \citep{s07} & Fuzzing & PG-RL & PPO & Learned RM (auto) & Yes & abstract\\
+S08 & ChatFuzz \citep{s08} & Hardware tests & PG-RL & Other RL & Automated & Yes & abstract\\
+S09 & LLM test-stimuli fine-tuning (DAC LBR) \citep{s09} & Hardware tests & PG-RL & Other RL & Automated & Yes & abstract\\
+S11 & Penetron \citep{s11} & Penetration testing & PG-RL & GRPO & Automated & Yes & abstract\\
+S12 & TriUTest \citep{s12} & Unit tests & PG-RL & GRPO & Automated & Yes & abstract\\
+S13 & TestCTRL \citep{s13} & Unit tests & PG-RL & PPO & Learned RM (auto) & Yes & abstract\\
+S14 & RESTOR \citep{s14} & Oracles/\allowbreak{}assertions & PG-RL & GRPO & Automated & Yes & abstract\\
+S15 & CovRL-Fuzz \citep{s15} & Fuzzing & PG-RL & PPO & Automated & Yes & full text\\
+S16 & BRAT \citep{s16} & Test inputs (API) & Filtered SFT & Rejection-sampling FT & Automated & Yes & abstract\\
+S17 & UTRL \citep{s17} & Unit tests & PG-RL & GRPO & Automated & Yes & full text$^{\dagger}$\\
+S18 & Repair-R1 \citep{s18} & Reproduction/\allowbreak{}agentic tests & PG-RL & GRPO & Automated & Preprint & abstract$^{\dagger}$\\
+S19 & TestDecision \citep{s19} & Unit tests & PG-RL & Other RL & Automated & Preprint & abstract\\
+S20 & HarnessLLM \citep{s20} & Unit tests & PG-RL & GRPO & Automated & Preprint & abstract\\
+S21 & TB or Not TB (CD-DPO) \citep{s21} & Hardware tests & Offline PO & DPO/KTO & Automated & Preprint & abstract\\
+S22 & PyTester \citep{s22} & Unit tests & PG-RL & PPO & Automated & Yes & abstract\\
+S23 & MIST-RL \citep{s23} & Unit tests & PG-RL & GRPO & Automated & Preprint & abstract\\
+S24 & Pentest-R1 \citep{s24} & Penetration testing & PG-RL & GRPO & Expert demos & Preprint & full text\\
+S25 & Code-A1 \citep{s25} & Unit tests & PG-RL & GRPO & Automated & Preprint & abstract$^{\dagger}$\\
+S26 & CURE \citep{s26} & Unit tests & PG-RL & GRPO & Automated & Yes & full text$^{\dagger}$\\
+S27 & ATGen \citep{s27} & Unit tests & PG-RL & Other RL & Automated & Preprint & abstract\\
+S28 & SAGE (grammar extraction) \citep{s28} & Test inputs (grammar) & PG-RL & GRPO & Automated & Preprint & abstract\\
+S29 & Pen-Strategist \citep{s29} & Penetration testing & PG-RL & Other RL & NR & Preprint & abstract\\
+S30 & ACE \citep{s30} & Unit tests & Offline PO & DPO/KTO & Automated & Preprint & abstract$^{\dagger}$\\
+S31 & Ockhamareto \citep{s31} & Unit tests & PG-RL & GRPO & Automated & Preprint & full text\\
+S32 & Oracle-conversion GRPO \citep{s32} & Oracles/\allowbreak{}assertions & PG-RL & GRPO & Automated & Preprint & abstract\\
+S33 & Two-stage RL test generation (TCS) \citep{s33} & Unit tests & PG-RL & Other RL & Automated & Preprint & abstract$^{\dagger}$\\
+S34 & CHORUS \citep{s34} & Hardware tests & PG-RL & Other RL & Automated & Preprint & abstract\\
+S35 & ExecCritic \citep{s35} & Reproduction/\allowbreak{}agentic tests & PG-RL & Other RL & Automated & Preprint & full text\\
+S36 & CoVer (information-gain tests) \citep{s36} & Unit tests & PG-RL & GRPO & Automated & Preprint & abstract$^{\dagger}$\\
+S37 & CovR \citep{s37} & Hardware tests & PG-RL & Other RL & Automated & Preprint & abstract\\
+S38 & CVeDRL \citep{s38} & Unit tests & PG-RL & Other RL & Automated & Preprint & abstract\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section*{S4 Extracted contrasts and outcome definitions}
+Tables~\ref{tab:s2} and \ref{tab:s3} report the twelve descriptive contrasts from eight studies and the definitions behind them. No confidence intervals are estimated because within-task covariance, independence structure and, for four contrasts, the denominator are not reported; the main article (Table~4 and Fig.~3) instead displays, for the eight contrasts with a reported $n$, the widest normal-approximation paired interval consistent with the reported marginal rates (Fr\'echet upper bound on discordance), recorded in \texttt{tables/forest\_bounds.csv}, as a descriptive bound that is used neither for weighting nor for inference. Two contrasts need particular care: the ExecCritic task-level comparison is against a workflow without generated tests rather than against the untuned tester, and the Pentest-R1 extraction gives the same baseline for its base-model and SFT comparisons, so the two contrasts are treated as dependent and are not counted as independent evidence.
+
+\begin{table}[h]
+\caption{Descriptive effect inventory. $\Delta$, absolute percentage-point difference; NR, not reported.}\label{tab:s2}
+\footnotesize
+\begin{tabular}{@{}L{0.30\linewidth}L{0.08\linewidth}L{0.20\linewidth}rrrr@{}}
+\toprule Study & Comp. & Construct & Base \% & Post \% & $\Delta$ & $n$\\ \midrule
+CURE (7B) \citep{s26} & Base & Test validity & 27.30 & 60.00 & +32.70 & NR\\
+ExecCritic \citep{s35} & Base & Test validity & 22.20 & 62.20 & +40.00 & 500\\
+Oracle-conversion GRPO \citep{s32} & Base & Test validity & 28.59 & 42.54 & +13.95 & 142\\
+GRPO-SMu \citep{s02} & Base & Test validity & 15.70 & 33.30 & +17.60 & NR\\
+R1-Fuzz \citep{s05} & Base & Input validity (fuzzing) & 8.00 & 50.00 & +42.00 & NR\\
+UTRL \citep{s17} & Base & Fault discrimination & 9.80 & 14.90 & +5.10 & 945\\
+Oracle-conversion GRPO \citep{s32} & Base & Fault discrimination & 12.23 & 14.15 & +1.92 & 142\\
+ExecCritic \citep{s35} & No-test & Task-level quality outcome & 61.20 & 72.60 & +11.40 & 500\\
+Pentest-R1 \citep{s24} & Base & Task-level quality outcome & 3.00 & 24.20 & +21.20 & 33\\
+UTRL \citep{s17} & SFT & Fault discrimination & 11.70 & 14.90 & +3.20 & 945\\
+Pentest-R1 \citep{s24} & SFT & Task-level quality outcome & 3.00 & 24.20 & +21.20 & 33\\
+CHORUS \citep{s34} & SFT & Test validity & 69.20 & 85.50 & +16.30 & NR\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\caption{Outcome metric, evaluation unit and comparator checkpoint for each contrast.}\label{tab:s3}
+\footnotesize
+\begin{tabular}{@{}L{0.20\linewidth}L{0.28\linewidth}L{0.26\linewidth}L{0.20\linewidth}@{}}
+\toprule Study (comp.) & Metric & Evaluation unit & Comparator\\ \midrule
+CURE (7B) (Base) & Unit-test accuracy (mean of 5 benchmarks) & generated test cases per problem (n not reported) & Base Qwen2.5-7B-Instruct\\
+ExecCritic (Base) & Reproduction-test Base-to-Gold success & SWE-bench Verified issues & Base Qwen test agent\\
+Oracle-conversion GRPO (Base) & Full-test correctness & TC-Bench evaluation tasks & Base Qwen3.5-9B\\
+GRPO-SMu (Base) & Golden-RTL test pass rate & benchmark designs (n not reported) & Baseline 7B\\
+R1-Fuzz (Base) & Valid targeted input (pass@1) & coverage-slicing questions (n not reported) & Base Qwen2.5-7B\\
+UTRL (Base) & Best-of-32 code accuracy using generated tests & TACO problems & Base Qwen3-4B\\
+Oracle-conversion GRPO (Base) & Effective full kill (mutants detected) & TC-Bench evaluation tasks & Base Qwen3.5-9B\\
+ExecCritic (No-test) & SWE-bench Verified resolved rate & SWE-bench Verified issues & No-test baseline\\
+Pentest-R1 (Base) & AutoPenBench task success & AutoPenBench tasks & Base DeepSeek-R1-Qwen3-8B\\
+UTRL (SFT) & Best-of-32 code accuracy using generated tests & TACO problems & SFT Qwen3-4B\\
+Pentest-R1 (SFT) & AutoPenBench task success & AutoPenBench tasks & SFT checkpoint\\
+CHORUS (SFT) & CVDP-ECov agentic Pass@1 & benchmark tasks (n not reported) & LLM4Cov SFT checkpoint\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S5 Appraisal ledger}
+Table~\ref{tab:s4} lists the ten documentation indicators (Y reported, N not reported, U unclear) for every study. They describe what could be established from the available record, mostly an abstract, and are not a validated risk-of-bias score. They were used to inform the risk-of-bias domain of the certainty ratings (S10), together with five considerations: task selection and benchmark representativeness; comparability of models, data, optimisation and inference budgets; independence and correctness of evaluation oracles, including contamination and reward leakage; precision, seed variability and clustering; and selective presentation of metrics, checkpoints or benchmark subsets.
+
+\footnotesize
+\begin{longtable}{@{}lL{0.27\linewidth}cccccccccc l@{}}
+\caption{Appraisal indicators. A1 same-base comparator; A2 matched SFT control; A3 evaluation independent of reward; A4 leakage addressed; A5 repeated runs or variance; A6 compute/tuning parity; A7 downstream outcome; A8 reward-gaming analysis; A9 artefacts available; A10 peer reviewed.}\label{tab:s4}\\
+\toprule ID & Study & A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 & A9 & A10 & Basis\\ \midrule \endfirsthead
+\toprule ID & Study & A1 & A2 & A3 & A4 & A5 & A6 & A7 & A8 & A9 & A10 & Basis\\ \midrule \endhead
+S01 & RLSQM & Y & N & U & U & N & U & N & N & U & Y & abstract\\
+S02 & GRPO-SMu & Y & U & U & U & U & U & Y & N & U & Y & abstract\\
+S03 & SLT test-program LLM & U & U & U & U & U & U & N & N & U & Y & abstract\\
+S04 & Teaching Llamas to Test & N & U & Y & U & U & U & Y & N & U & Y & abstract\\
+S05 & R1-Fuzz & Y & N & U & U & Y & U & Y & N & U & Y & full text\\
+S06 & HITL-RL test cases & Y & N & U & U & Y & U & N & N & U & Y & abstract\\
+S07 & GPTFuzzer (WAF) & N & N & U & U & U & U & Y & N & U & Y & abstract\\
+S08 & ChatFuzz & N & N & U & U & U & U & N & N & U & Y & abstract\\
+S09 & LLM test-stimuli fine-tuning (DAC LBR) & N & U & U & U & U & U & N & N & U & Y & abstract\\
+S11 & Penetron & N & U & U & U & U & U & N & N & U & Y & abstract\\
+S12 & TriUTest & N & Y & U & U & U & U & Y & Y & U & Y & abstract\\
+S13 & TestCTRL & N & U & U & Y & U & U & Y & N & U & Y & abstract\\
+S14 & RESTOR & N & N & U & U & U & U & Y & N & U & Y & abstract\\
+S15 & CovRL-Fuzz & N & Y & U & U & Y & U & Y & N & U & Y & full text\\
+S16 & BRAT & N & N & U & U & U & U & Y & N & U & Y & abstract\\
+S17 & UTRL & Y & Y & Y & U & N & U & Y & Y & U & Y & full text\\
+S18 & Repair-R1 & Y & U & U & U & U & U & Y & N & Y & N & abstract\\
+S19 & TestDecision & Y & U & U & U & U & U & Y & N & U & N & abstract\\
+S20 & HarnessLLM & U & U & U & U & U & U & U & N & Y & N & abstract\\
+S21 & TB or Not TB (CD-DPO) & N & N & U & U & U & U & N & N & U & N & abstract\\
+S22 & PyTester & N & N & U & U & U & U & N & N & U & Y & abstract\\
+S23 & MIST-RL & N & N & U & U & U & U & Y & Y & U & N & abstract\\
+S24 & Pentest-R1 & Y & Y & U & U & N & U & Y & N & U & N & full text\\
+S25 & Code-A1 & N & N & U & U & U & U & Y & Y & U & N & abstract\\
+S26 & CURE & Y & N & Y & U & Y & U & Y & Y & Y & Y & full text\\
+S27 & ATGen & N & Y & U & U & U & U & Y & N & U & N & abstract\\
+S28 & SAGE (grammar extraction) & N & N & U & U & U & U & Y & N & U & N & abstract\\
+S29 & Pen-Strategist & Y & N & U & U & U & U & Y & N & U & N & abstract\\
+S30 & ACE & N & N & Y & U & U & U & Y & N & U & N & abstract\\
+S31 & Ockhamareto & Y & N & Y & Y & U & U & N & Y & U & N & full text\\
+S32 & Oracle-conversion GRPO & Y & N & Y & Y & Y & U & Y & Y & U & N & abstract\\
+S33 & Two-stage RL test generation (TCS) & U & U & U & U & U & U & Y & N & U & N & abstract\\
+S34 & CHORUS & N & Y & U & U & U & U & N & N & U & N & abstract\\
+S35 & ExecCritic & Y & N & Y & U & U & U & Y & Y & Y & N & full text\\
+S36 & CoVer (information-gain tests) & Y & N & U & U & U & U & Y & Y & U & N & abstract\\
+S37 & CovR & N & N & U & U & U & U & N & N & U & N & abstract\\
+S38 & CVeDRL & U & U & U & U & U & U & N & N & Y & N & abstract\\
+\midrule Total Y & & 14 & 6 & 7 & 3 & 5 & 0 & 24 & 9 & 5 & 18 & \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section*{S6 Screening record}
+Of the 196 forwarded records, 37 were included and 156 excluded, and three were not included because their eligibility could not be determined without an abstract. Table~\ref{tab:ex} gives the exclusion reasons after adjudication of the discordant records (S7). Records excluded by the automated concept screen (691) are listed with their rule-based reason in the replication archive.
+
+\begin{table}[h]
+\caption{Title-and-abstract exclusion reasons (first reviewer, $n=156$).}\label{tab:ex}
+\footnotesize
+\begin{tabular}{@{}llr@{}}
+\toprule Code & Reason & Records\\ \midrule
+E5 & Tests only a code-generation reward & 39\\
+E4 & RL trains a non-LLM agent/controller & 34\\
+E7 & Off-topic domain & 26\\
+E2 & No RL/preference post-training & 21\\
+E6 & Secondary study or front matter & 18\\
+E3 & Not a testing task & 15\\
+DUP & Duplicate study & 2\\
+E8 & No empirical evaluation & 1\\
+\midrule & Eligibility not determinable (no abstract); not included & 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Citation-search candidates.} The 26 candidates were assessed through AI-assisted proposals with written rationales (Table~\ref{tab:cit}), which the first author reviewed: 20 excluded, 1 duplicate of an included study, 2 unclear and 3 proposed for inclusion. Because the eligibility of the five candidates proposed for inclusion or rated unclear could not be confirmed, none was added; they are listed here as potentially relevant studies for a future update.
+
+\footnotesize
+\begin{longtable}{@{}lL{0.33\linewidth}lL{0.48\linewidth}@{}}
+\caption{AI-assisted screening proposals for the 26 citation-search candidates.}\label{tab:cit}\\
+\toprule ID & Title & Proposal & Rationale\\ \midrule \endfirsthead
+\toprule ID & Title & Proposal & Rationale\\ \midrule \endhead
+C0090 & Multi-dimensional Constraint-based Test Case Generation and Evaluation Framework for Large Language Models & E4 & RL optimizes a test-case generation policy for evaluating LLMs; no evidence that the tested language model's weights are post-trained for testing.\\
+C0094 & ACECODER: Acing Coder RL via Automated Test-Case Synthesis & E5 & RL optimizes a code-solving model; synthesized tests provide training rewards, not a post-trained software tester.\\
+C0106 & Reinforcement Learning for Generative AI: A Survey & E6 & General survey of reinforcement learning for generative AI; not a primary empirical testing study.\\
+C0202 & From Greedy Steps to Global Optimization: Learning Sequential Test Suite Generation & DUP & Published TestDecision study; matches the TestDecision entry already included as S19. Do not double-count.\\
+C0219 & LlamaRestTest: Effective REST API Testing with Small Language Models & E2 & REST API testing models use supervised fine-tuning/quantization; no RL or preference post-training reported.\\
+C0431 & Learning to Solve and Verify: A Self-Play Framework for Code and Test Generation & include & Sol-Ver explicitly trains its test-generating verifier through DPO and evaluates unit-test generation; eligible for full-text assessment.\\
+C0461 & Scaling Coding Agents via Atomic Skills & unclear & Joint RL covers unit-test generation and issue reproduction, but the arXiv preprint is withdrawn. Verify the full version, withdrawal, and replacement before inclusion.\\
+C0490 & CodeRL+: Improving Code Generation via Reinforcement with Execution Semantics Alignment & E5 & RLVR improves code generation using execution-semantics feedback; tests/verification are rewards rather than the trained model's testing task.\\
+C0546 & Teaching Large Language Models to Self-Debug & E2 & Self-debugging is principally an inference-time prompting/execution loop; no qualifying RL or preference post-training of a tester.\\
+C0630 & Teaching Agents to Code Reliably & include & RL explicitly trains an assertion-generating verifier to distinguish correct from incorrect patches; verify the testing-role results in full text.\\
+C0631 & Verification Reward Model for Reinforcement Learning in Chip Design Verification & E8 & Position/framework paper with a proposed experimental program; authors report no training or empirical verification results.\\
+C0636 & Binary Decompilation LLM with Feedback-Driven Multi-Turn Refinement & E3 & RL post-trains a binary-decompilation model, not a software- or hardware-testing model.\\
+C0645 & KodCode: A Diverse, Challenging, and Verifiable Synthetic Dataset for Coding & E3 & Synthetic coding dataset and verifiable code-generation training resource; unit tests verify solutions rather than being the trained task.\\
+C0663 & Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model? & E3 & Investigates RLVR reasoning capacity across benchmarks; no post-trained model whose task is generating/evaluating tests.\\
+C0673 & Large Language Monkeys: Scaling Inference Compute with Repeated Sampling & E2 & Repeated sampling at inference time; no RL or preference updates to model weights.\\
+C0689 & Negative-Only Policy Optimization for One-Sided Verifiable Rewards & E5 & Policy optimization improves solutions/code under partial verifier rewards; unit tests are reward signals, not the trained testing task.\\
+C0703 & GrowLoop: Self-Evolving Conversation Evaluation Seeded by Human & E7 & Conversation evaluation and rubric evolution, not software/hardware testing.\\
+C0716 & CodeScaler: Scaling Code LLM Training and Test-Time Inference via Reward Models & E5 & Reward model supports RL and test-time selection for code generation, not post-training a test generator.\\
+C0732 & Loong: Synthesize Long Chain-of-Thoughts at Scale through Verifiers & E3 & Verifier-driven chain-of-thought synthesis across reasoning domains; not language-model-based software testing.\\
+C0772 & RePair: Automated Program Repair with Process-based Feedback & E3 & Reinforcement-guided program repair, not test or oracle generation.\\
+C0819 & Improving Generalization of Autonomous SOC Agents through Adversarial Co-Evolutionary Reinforcement Learning & unclear & Only title/metadata could be verified. Need the abstract/full text to establish whether an LLM is weight-updated and performs software/security testing rather than SOC defense.\\
+C0889 & QiMeng-CodeV-R1: Reasoning-Enhanced Verilog Generation & E5 & RL trains a Verilog code generator; testbenches are verification/reward instruments, not the trained model's output task.\\
+C0915 & SWE-RM: Execution-free Feedback For Software Engineering Agents & E3 & Execution-free reward modeling for software-engineering/coding agents; no testing-model post-training demonstrated.\\
+C0929 & ReVeal: Self-Evolving Code Agents via Reliable Self-Verification & include & ReVeal co-trains code generation and explicit test-based self-verification via RL; check independent test-generation evaluation in full text.\\
+C0969 & Propose, Solve, Verify: Self-Play Through Formal Verification & E5 & Formal verification supervises self-play for program/code generation; testing is not the trained target task.\\
+C0975 & StepCoder: Improving Code Generation with Reinforcement Learning from Compiler Feedback & E3 & Compiler-feedback RL improves code generation; does not train a language model to generate/evaluate software tests.\\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\section*{S7 Screening consistency}
+\paragraph{Agreement statistic.} For the 196 forwarded records, exclusion codes E2--E8 and DUP are mapped to \emph{exclude}, and unweighted Cohen's $\kappa$ is computed over \emph{include}, \emph{exclude} and \emph{unclear}. With $n_{ij}$ records assigned category $i$ by the reviewer and $j$ by the comparison source and $N=\sum_{ij}n_{ij}$,
+\begin{equation}
+\kappa=\frac{p_o-p_e}{1-p_e},\qquad p_o=\sum_i \frac{n_{ii}}{N},\qquad p_e=\sum_i \frac{n_{i+}n_{+i}}{N^2}.
+\end{equation}
+The contingency matrix, $p_o$, $p_e$, $\kappa$ and a 95\% paired-record bootstrap interval are reported below.
+
+\paragraph{Inter-rater agreement.} Screening was performed by a single reviewer, so inter-rater agreement between independent human reviewers is not reported.
+
+\paragraph{AI consistency check (not inter-rater reliability).} The reviewer's decisions were compared with a separate set of AI-generated proposals for all 196 records. The proposals were generated with the reviewer's decisions visible and without human involvement, so the comparison is neither blinded nor independent and can only reveal records whose classification is unstable. Observed agreement was 96.9\% (expected 67.3\%), $\kappa=0.91$ (bootstrap 95\% interval 0.82--0.97), and the same exclusion code was assigned to 146 of 154 records excluded by both (Table~\ref{tab:mat}).
+
+\begin{table}[h]
+\caption{Reviewer decisions (rows) against AI-assisted proposals (columns), before adjudication.}\label{tab:mat}
+\footnotesize
+\begin{tabular}{@{}lrrrr@{}}
+\toprule Reviewer 1 $\backslash$ AI & include & exclude & unclear & Total\\ \midrule
+include & 36 & 0 & 1 & 37\\
+exclude & 1 & 154 & 1 & 156\\
+unclear & 0 & 3 & 0 & 3\\
+\midrule Total & 37 & 157 & 2 & 196\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Discordant records and their causes.} Table~\ref{tab:disc} lists the six discordant records, all of which were adjudicated by the first author. Apart from HARVEST and CVeDRL, the discordance had two systematic causes. Three Springer Nature records had no abstract in the export, so the reviewer marked them unclear as the protocol prescribes, whereas the AI check consulted publisher pages; because neither source established that an LLM's weights were updated, they were not included. FixAudit exposed an ambiguity in the eligibility criteria for models jointly trained to generate code and tests, which Amendment~1 (S8) resolves.
+
+\begin{table}[h]
+\caption{Discordant records between reviewer decisions and AI-assisted proposals, with their resolution.}\label{tab:disc}
+\footnotesize
+\begin{tabular}{@{}lL{0.24\linewidth}llL{0.38\linewidth}@{}}
+\toprule ID & Record & R1 & AI & Cause and resolution\\ \midrule
+R0258 & HARVEST & include & unclear & RL optimises prompt construction; excluded E4\\
+R0860 & CVeDRL \citep{s38} & exclude & include & RL trains a 0.6B unit-test generator; included as S38\\
+R0631 & RL--LLMfuzzer & unclear & exclude & No abstract; LLM weight update not established; not included\\
+R0638 & LLM-RLFuzz & unclear & exclude & No abstract; LLM weight update not established; not included\\
+R0645 & LLM-augmented RL for web GUI testing & unclear & exclude & No abstract; LLM weight update not established; not included\\
+R0840 & FixAudit & exclude & unclear & Dual-role ambiguity; excluded E5 under Amendment~1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S8 Protocol, deviations and amendment}
+\paragraph{Operational protocol.} The review question uses a PICO formulation adapted to software engineering (main Table~1): the population is the set of testing problems and evaluation instances; the intervention is a weight update to a language model whose learned task is producing tests or testing decisions; comparators are an untuned same-base model, a matched SFT checkpoint or another training reward with other conditions controlled; and outcomes are artefact validity, input exploration, fault discrimination, downstream consequences and integrity failures, analysed separately. Inclusion in the descriptive evidence map is broader than inclusion in quantitative synthesis: a single-arm study can inform the feedback taxonomy but cannot estimate comparative effectiveness. The units of evidence are distinguished as the report (publication or preprint record), the study, the contrast and the evaluation unit (issue, problem, program, design, mutant or task); repeated contrasts from one report are treated as dependent.
+
+\paragraph{Registration and deviations.} The review was not prospectively registered; PROSPERO does not accept reviews without a health-related outcome, and the operational protocol is therefore reported in full in this section. The protocol was refined during manuscript development, including in response to peer review. The principal deviations are (i) retargeting from a pooled meta-analysis to a SWiM synthesis after the decision gate was formalised, which superseded an earlier assumption-based pooled estimate (S9); (ii) separation of comparators (base, matched SFT, no-test workflow) after extraction; (iii) introduction of GRADE-informed certainty ratings; (iv) the author adjudication of six discordant records; and (v) Amendment~1. AI assistance was used for query drafting, scripting, screening proposals, extraction and drafting, and does not constitute an independent reviewer.
+
+\paragraph{Amendment 1 (30 November 2026, post hoc).} A study in which a single model, or a co-trained pair of models, learns both to generate code and to generate tests is eligible only if (a) the test-generating role is itself updated by RL, preference optimisation or feedback-filtered SFT, and (b) at least one reported outcome evaluates the generated tests themselves (validity, coverage, mutant or fault detection, or accuracy in selecting correct programs); otherwise it is excluded under E5. The amendment was prompted by a discordant record and applied retrospectively (Table~\ref{tab:amend}).
+
+\begin{table}[h]
+\caption{Retrospective application of Amendment~1 to dual-role studies.}\label{tab:amend}
+\footnotesize
+\begin{tabular}{@{}L{0.18\linewidth}L{0.27\linewidth}L{0.29\linewidth}L{0.18\linewidth}@{}}
+\toprule Study & (a) Test role post-trained & (b) Tests evaluated & Result\\ \midrule
+UTRL \citep{s17} & GRPO discrimination reward & Test quality vs SFT; program selection & meets\\
+Repair-R1 \citep{s18} & RL co-optimisation & Test-generation success, coverage & meets\\
+Code-A1 \citep{s25} & Test LLM trained by RL & Test-generation capability & meets\\
+CURE \citep{s26} & RL co-evolution & Unit-test accuracy & meets\\
+TCS \citep{s33} & Two-stage RL & Answer selection with generated tests & meets\\
+CoVer \citep{s36} & Single-policy GRPO & Selection within a test-based ranking pipeline & meets\\
+ACE \citep{s30} & KTO on adversarial tests & Not reported in abstract (code pass@1 only) & retained; no contrast\\
+FixAudit (excluded) & Not stated & Not reported (code outcomes only) & E5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S9 Synthesis decision gate and why no meta-analysis was performed}
+A contrast group was eligible for pooling only if it satisfied (i) a common outcome construct in a meaningful testing context, (ii) a matched comparator class and comparable intervention, (iii) independently evaluated test instances, (iv) a credible within-study uncertainty estimate and unit of analysis and (v) a sufficient number of independent studies (Table~\ref{tab:gate}). The gate was applied without reference to the size or direction of effects.
+
+\begin{table}[h]
+\caption{Decision gate by contrast group (\checkmark\ satisfied; $\times$ not satisfied; ? cannot be established).}\label{tab:gate}
+\footnotesize
+\begin{tabular}{@{}L{0.34\linewidth}cccccL{0.24\linewidth}@{}}
+\toprule Group (contrasts) & (i) & (ii) & (iii) & (iv) & (v) & Decision\\ \midrule
+Base: test-artefact validity (4) & $\times$ & \checkmark & ? & $\times$ & $\times$ & Narrative (SWiM)\\
+Base: input validity (1) & \checkmark & \checkmark & ? & $\times$ & $\times$ & Single contrast\\
+Base: fault discrimination (2) & $\times$ & \checkmark & ? & $\times$ & $\times$ & Narrative (SWiM)\\
+Base/no-test: task-level (2) & $\times$ & $\times$ & ? & $\times$ & $\times$ & Narrative (SWiM)\\
+Matched SFT: mixed constructs (3) & $\times$ & \checkmark & ? & $\times$ & $\times$ & Narrative (SWiM)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Paired and clustered binary effects.} When two systems are evaluated on the same $n$ independent tasks, the matched difference $\hat\delta=(n_{10}-n_{01})/n$ has a variance that depends on both discordant counts, which marginal pass rates do not determine. When several candidates are sampled per task, the independent unit is usually the task or program, and seed variation must be distinguished from test-set sampling variation. Coverage averaged over programs requires program-level outcomes or a justified resampling design. Neither an imputed $n$ nor an assumed distribution of discordant pairs is an acceptable basis for inverse-variance weighting.
+
+\paragraph{Planned inference, had the gate been passed.} Construct-specific random-effects models with restricted maximum likelihood estimation of $\tau^2$, Hartung--Knapp intervals, $I^2$ and prediction intervals; one prespecified primary contrast per study or a multilevel model; subgroups by testing domain, comparator class and training mechanism; and sensitivity analyses excluding preprints and unclear comparators.
+
+\paragraph{Superseded analysis.} An earlier working analysis pooled four heterogeneous downstream contrasts with DerSimonian--Laird random effects and Hartung--Knapp intervals, giving an illustrative +7.7 percentage points (95\% interval $-2.6$ to 18.0), and a corresponding proxy estimate of +29.6 points. These values are not retained because comparators, constructs and denominators were inconsistent and within-task covariance was unobserved; they are reported only to document the change in analytic strategy.
+
+\section*{S10 Certainty of evidence}
+Certainty was judged per outcome with a GRADE-informed approach \citep{guyatt}. Because the comparisons are benchmark experiments in which neither tasks nor seeds are allocated in a way that protects against selective comparison, evidence started at low certainty and was downgraded one level per serious concern (Table~\ref{tab:grade}). The judgements were made by a single reviewer.
+
+\begin{table}[h]
+\caption{GRADE-informed domain judgements per outcome (main Table~6).}\label{tab:grade}
+\footnotesize
+\begin{tabular}{@{}L{0.22\linewidth}L{0.11\linewidth}L{0.11\linewidth}L{0.11\linewidth}L{0.11\linewidth}L{0.10\linewidth}l@{}}
+\toprule Outcome (comparator) & Risk of bias & Inconsistency & Indirectness & Imprecision & Publication bias & Certainty\\ \midrule
+Test-artefact validity (base) & Serious & Not assessable & Serious & Serious & Suspected & Very low\\
+Input validity (base) & Serious & Not assessable & Serious & Serious & Suspected & Very low\\
+Fault discrimination (base) & Serious & Not assessable & Not serious & Serious & Suspected & Very low\\
+Task-level outcome (base/no-test) & Serious & Not assessable & Serious & Serious & Suspected & Very low\\
+Any outcome (matched SFT) & Serious & Serious & Not serious & Serious & Suspected & Very low\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S11 SWiM reporting crosswalk}
+\begin{table}[h]
+\caption{Synthesis Without Meta-analysis (SWiM) items \citep{campbell}.}\label{tab:swim}
+\footnotesize
+\begin{tabular}{@{}lL{0.36\linewidth}L{0.52\linewidth}@{}}
+\toprule Item & Requirement & Location and implementation\\ \midrule
+1 & Grouping studies for synthesis & By mechanism, comparator and outcome construct (main \S3.7, Table~5)\\
+2 & Standardised metric and transformation & Descriptive absolute percentage-point difference (main Eq.~1); no transformation\\
+3 & Synthesis method & Structured tabulation and display without vote counting (main \S3.7)\\
+4 & Criteria for prioritising results & Downstream outcomes primary; constructs analysed separately (main \S3.7)\\
+5 & Investigation of heterogeneity & Qualitative, per outcome (main Table~6)\\
+6 & Certainty of evidence & GRADE-informed (main \S3.8, \S4.7; S10)\\
+7 & Data presentation methods & Main Tables~4--6, Figs.~3--4; S4\\
+8 & Reporting results & Main \S4.5--4.7\\
+9 & Limitations of the synthesis & Main \S5.5; S0, S13\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{S12 PRISMA 2020 checklist}
+\footnotesize
+\input{prisma_table}
+\normalsize
+
+\section*{S13 Limitations of the review process and claims not supported}
+\paragraph{Limitations of the review process.} (1) Screening, extraction and appraisal were performed by a single reviewer with AI assistance, so inter-rater agreement is not reported; (2) 30 of the 37 included studies were coded from abstracts; (3) the automated exclusions were not audited by a second reviewer; (4) five citation candidates whose eligibility could not be confirmed were not added, and twelve reference lists unavailable through the API were not inspected manually; (5) ACE was retained although Amendment~1 condition (b) could not be confirmed from its abstract, which does not affect any quantitative result; and (6) the protocol was not prospectively registered. An update of the review with duplicate screening and full-text extraction of every study would address (1)--(4).
+
+\paragraph{Claims not supported by the present evidence.} That two reviewers independently selected the included studies; that the search found all eligible studies; that RL improves software quality by a pooled percentage; that test-artefact gains transfer to downstream outcomes at a fixed ratio; that reward hacking caused the observed attenuation; that human-feedback rewards have no benefit; and that the included studies are of high quality.
+
+\section*{S14 Replication package}
+The replication package accompanying the article contains: the deduplicated record ledger with automated and title-and-abstract decisions; the extraction, coding, appraisal and effect files; the citation-search candidates and AI-assisted proposals; the screening workbook with the labelled AI proposals and the discordance analysis; the AI consistency-check output; and the Python scripts (\texttt{01\_merge.py} to \texttt{15\_supplement.py}) that regenerate every count, table and figure. The original licensed database exports and abstracts are not redistributed, so the pre-deduplication counts can be reproduced only by the authors.
+
+\bibliography{references_review}
+\end{document}

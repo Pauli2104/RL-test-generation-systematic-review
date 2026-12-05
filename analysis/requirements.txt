@@ -1,0 +1,6 @@
+# Python 3.12.10 (Windows 11); LaTeX: MiKTeX with Springer Nature sn-jnl template
+numpy==2.4.5
+scipy==1.17.1
+matplotlib==3.10.9
+python-docx==1.2.0
+openpyxl==3.1.5

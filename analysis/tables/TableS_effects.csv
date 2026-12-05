@@ -1,0 +1,13 @@
+study,comparison,level,construct,metric,unit,n,baseline %,post-trained %,RD (pp),SE upper (independent),95% CI upper-bound variance,"SE lower (paired, minimal discordance)",95% CI lower-bound variance
+CURE (7B),vs_base,proxy,Test validity,Unit-test accuracy (mean of 5 benchmarks),generated test cases per problem (n not reported),NR,27.3,60.0,32.7,nan,,nan,
+ExecCritic,vs_base,proxy,Test validity,Reproduction-test Base-to-Gold success,SWE-bench Verified issues,500,22.2,62.2,40.0,2.86,34.4 to 45.6,2.19,35.7 to 44.3
+Oracle-conversion GRPO,vs_base,proxy,Test validity,Full-test correctness,TC-Bench evaluation tasks,142,28.6,42.5,14.0,5.62,2.9 to 25.0,2.91,8.3 to 19.6
+GRPO-SMu,vs_base,proxy,Test validity,Golden-RTL test pass rate,benchmark designs (n not reported),NR,15.7,33.3,17.6,nan,,nan,
+R1-Fuzz,vs_base,proxy,Input validity (fuzzing),Valid targeted input (pass@1),coverage-slicing questions (n not reported),NR,8.0,50.0,42.0,nan,,nan,
+UTRL,vs_base,downstream,Fault discrimination,Best-of-32 code accuracy using generated tests,TACO problems,945,9.8,14.9,5.1,1.51,2.1 to 8.1,0.72,3.7 to 6.5
+Oracle-conversion GRPO,vs_base,downstream,Fault discrimination,Effective full kill (mutants detected),TC-Bench evaluation tasks,142,12.2,14.2,1.9,4.01,-5.9 to 9.8,1.15,-0.3 to 4.2
+ExecCritic,vs_base,downstream,Task-level quality outcome,SWE-bench Verified resolved rate,SWE-bench Verified issues,500,61.2,72.6,11.4,2.95,5.6 to 17.2,1.42,8.6 to 14.2
+Pentest-R1,vs_base,downstream,Task-level quality outcome,AutoPenBench task success,AutoPenBench tasks,33,3.0,24.2,21.2,8.03,5.5 to 36.9,7.11,7.3 to 35.1
+UTRL,vs_sft,downstream,Fault discrimination,Best-of-32 code accuracy using generated tests,TACO problems,945,11.7,14.9,3.2,1.56,0.1 to 6.3,0.57,2.1 to 4.3
+Pentest-R1,vs_sft,downstream,Task-level quality outcome,AutoPenBench task success,AutoPenBench tasks,33,3.0,24.2,21.2,8.03,5.5 to 36.9,7.11,7.3 to 35.1
+CHORUS,vs_sft,proxy,Test validity,CVDP-ECov agentic Pass@1,benchmark tasks (n not reported),NR,69.2,85.5,16.3,nan,,nan,

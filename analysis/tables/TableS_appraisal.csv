@@ -1,0 +1,38 @@
+id,study,A1_same_base_comparator,A2_matched_sft_control,A3_eval_independent_of_reward,A4_leakage_addressed,A5_variance_or_repeated_runs,A6_compute_parity,A7_downstream_outcome,A8_reward_gaming_analysis,A9_artefacts_available,A10_peer_reviewed,coding_source
+S01,RLSQM,Y,N,U,U,N,U,N,N,U,Y,abstract
+S02,GRPO-SMu,Y,U,U,U,U,U,Y,N,U,Y,abstract
+S03,SLT test-program LLM,U,U,U,U,U,U,N,N,U,Y,abstract
+S04,Teaching Llamas to Test,N,U,Y,U,U,U,Y,N,U,Y,abstract
+S05,R1-Fuzz,Y,N,U,U,Y,U,Y,N,U,Y,full text (prior extraction)
+S06,HITL-RL test cases,Y,N,U,U,Y,U,N,N,U,Y,abstract
+S07,GPTFuzzer (WAF),N,N,U,U,U,U,Y,N,U,Y,abstract
+S08,ChatFuzz,N,N,U,U,U,U,N,N,U,Y,abstract
+S09,LLM test-stimuli fine-tuning (DAC LBR),N,U,U,U,U,U,N,N,U,Y,abstract
+S11,Penetron,N,U,U,U,U,U,N,N,U,Y,abstract
+S12,TriUTest,N,Y,U,U,U,U,Y,Y,U,Y,abstract
+S13,TestCTRL,N,U,U,Y,U,U,Y,N,U,Y,abstract
+S14,RESTOR,N,N,U,U,U,U,Y,N,U,Y,abstract
+S15,CovRL-Fuzz,N,Y,U,U,Y,U,Y,N,U,Y,full text (prior extraction)
+S16,BRAT,N,N,U,U,U,U,Y,N,U,Y,abstract
+S17,UTRL,Y,Y,Y,U,N,U,Y,Y,U,Y,full text (prior extraction)
+S18,Repair-R1,Y,U,U,U,U,U,Y,N,Y,N,abstract
+S19,TestDecision,Y,U,U,U,U,U,Y,N,U,N,abstract
+S20,HarnessLLM,U,U,U,U,U,U,U,N,Y,N,abstract
+S21,TB or Not TB (CD-DPO),N,N,U,U,U,U,N,N,U,N,abstract
+S22,PyTester,N,N,U,U,U,U,N,N,U,Y,abstract
+S23,MIST-RL,N,N,U,U,U,U,Y,Y,U,N,abstract
+S24,Pentest-R1,Y,Y,U,U,N,U,Y,N,U,N,full text (prior extraction)
+S25,Code-A1,N,N,U,U,U,U,Y,Y,U,N,abstract
+S26,CURE,Y,N,Y,U,Y,U,Y,Y,Y,Y,full text (prior extraction)
+S27,ATGen,N,Y,U,U,U,U,Y,N,U,N,abstract
+S28,SAGE (grammar extraction),N,N,U,U,U,U,Y,N,U,N,abstract
+S29,Pen-Strategist,Y,N,U,U,U,U,Y,N,U,N,abstract
+S30,ACE,N,N,Y,U,U,U,Y,N,U,N,abstract
+S31,Ockhamareto,Y,N,Y,Y,U,U,N,Y,U,N,full text (prior extraction)
+S32,Oracle-conversion GRPO,Y,N,Y,Y,Y,U,Y,Y,U,N,abstract
+S33,Two-stage RL test generation (TCS),U,U,U,U,U,U,Y,N,U,N,abstract
+S34,CHORUS,N,Y,U,U,U,U,N,N,U,N,abstract
+S35,ExecCritic,Y,N,Y,U,U,U,Y,Y,Y,N,full text (prior extraction)
+S36,CoVer (information-gain tests),Y,N,U,U,U,U,Y,Y,U,N,abstract
+S37,CovR,N,N,U,U,U,U,N,N,U,N,abstract
+S38,CVeDRL,U,U,U,U,U,U,N,N,Y,N,abstract

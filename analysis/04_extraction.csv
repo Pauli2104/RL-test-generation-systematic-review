@@ -1,0 +1,38 @@
+id,study,year,peer_reviewed,publisher,subgroup,algorithm,reward_source,human_in_reward,comparators,paired_absolute,variance_reported,gaming_addressed,downstream_reported,source_of_numbers
+S01,RLSQM,2025,Y,IEEE,Unit tests,PPO,Learned RM on static quality metrics,N,Base; GPT-4,N,N,N,N,abstract
+S02,GRPO-SMu,2026,Y,IEEE,Hardware tests,GRPO,Simulation (golden RTL pass; mutation detection),N,Base; frontier LLMs,Y,NR,N,Y,abstract
+S03,SLT test-program LLM,2024,Y,IEEE,Hardware tests,Other RL,Simulation (IPC on Gem5),N,NR,N,NR,N,N,abstract
+S04,Teaching Llamas to Test,2025,Y,IEEE,Hardware tests,GRPO,Fault simulation,N,Random generation,N,NR,N,Y,abstract
+S05,R1-Fuzz,2026,Y,IEEE,Fuzzing,GRPO,Coverage distance to target branch,N,Base; prompted LLMs; fuzzers,Y,Y,N,Y,full text (prior extraction)
+S06,HITL-RL test cases,2026,Y,IEEE,Test cases (requirements),Other RL,Human correctness (w=0.50) + automated validation + intent,Y,Base LLM output,N,Y,N,N,abstract
+S07,GPTFuzzer (WAF),2024,Y,IEEE,Fuzzing,PPO,Bypass outcome + learned RM with KL penalty,N,ML-Driven; RAT,N,NR,N,Y,abstract
+S08,ChatFuzz,2024,Y,IEEE,Hardware tests,Other RL,Coverage,N,Hardware fuzzers,N,NR,N,N,abstract
+S09,LLM test-stimuli fine-tuning (DAC LBR),2025,Y,IEEE,Hardware tests,Other RL,Syntax + coverage,N,Commercial LLMs,N,NR,N,N,abstract
+S11,Penetron,2026,Y,IEEE,Penetration testing,GRPO,Structural validity + semantic correctness,N,Frontier LLMs,N,NR,N,N,abstract
+S12,TriUTest,2026,Y,Elsevier,Unit tests,GRPO,Mutation kill (marginal incremental),N,SFT-only; Pynguin; MuTAP,N,NR,Y,Y,abstract
+S13,TestCTRL,2026,Y,ACM,Unit tests,PPO,Learned RM predicting line coverage,N,LLM baselines,N,NR,N,Y,abstract
+S14,RESTOR,2026,Y,ACM,Oracles/assertions,GRPO,Execution (assertions hold) + field/semantic scores,N,Prompted baselines; production system,Y,NR,N,Y,abstract
+S15,CovRL-Fuzz,2024,Y,ACM,Fuzzing,PPO,TF-IDF weighted coverage,N,Fuzzers; SFT ablation,Y,Y,N,Y,full text (prior extraction)
+S16,BRAT,2026,Y,ACM,Test inputs (API),Rejection-sampling FT,Input validity (execution),N,Black-box API tools,N,NR,N,Y,abstract
+S17,UTRL,2025,Y,OpenReview,Unit tests,GRPO,Discrimination + validity,N,Base; SFT; GPT-4.1,Y,N,Y,Y,full text (prior extraction)
+S18,Repair-R1,2025,N,arXiv,Reproduction/agentic tests,GRPO,Execution (oracle tests),N,Vanilla base,N,NR,N,Y,abstract
+S19,TestDecision,2026,N,arXiv,Unit tests,Other RL,Marginal coverage gain,N,Base; GPT-5.2,N,NR,N,Y,abstract
+S20,HarnessLLM,2025,N,arXiv,Unit tests,GRPO,Execution (RLVR),N,NR,N,NR,N,NR,abstract
+S21,TB or Not TB (CD-DPO),2025,N,arXiv,Hardware tests,DPO/KTO,Preference pairs labelled by simulation coverage,N,Open and commercial LLMs,N,NR,N,N,abstract
+S22,PyTester,2024,Y,Elsevier,Unit tests,PPO,Execution (test correctness),N,Larger LLMs,N,NR,N,N,abstract
+S23,MIST-RL,2026,N,arXiv,Unit tests,GRPO,Mutation kill + redundancy penalty,N,SOTA RL/prompted,N,NR,Y,Y,abstract
+S24,Pentest-R1,2025,N,arXiv,Penetration testing,GRPO,Expert-walkthrough match (offline) + flag capture (online),Partial,Base; SFT; frontier LLMs,Y,N,N,Y,full text (prior extraction)
+S25,Code-A1,2026,N,arXiv,Unit tests,GRPO,Adversarial defect exposure + validity,N,Training on human-annotated tests,N,NR,Y,Y,abstract
+S26,CURE,2025,Y,OpenReview,Unit tests,GRPO,Execution matrix (tests vs sampled code),N,Base; similar-size coders,Y,Y,Y,Y,full text (prior extraction)
+S27,ATGen,2025,N,arXiv,Unit tests,Other RL,Adversarial bug discrimination,N,Prompting; SFT,N,NR,N,Y,abstract
+S28,SAGE (grammar extraction),2025,N,arXiv,Test inputs (grammar),GRPO,Verifiable grammar validity,N,17 LLMs,N,NR,N,Y,abstract
+S29,Pen-Strategist,2026,N,arXiv,Penetration testing,Other RL,NR,N,Base; GPT-5,N,NR,N,Y,abstract
+S30,ACE,2026,N,arXiv,Unit tests,DPO/KTO,Execution-derived preferences,N,Solver-verifier baselines,N,NR,N,Y,abstract
+S31,Ockhamareto,2026,N,arXiv,Unit tests,GRPO,Mutation kill + Pareto test count,N,MIST-RL; base,Y,NR,Y,N,full text (prior extraction)
+S32,Oracle-conversion GRPO,2026,N,arXiv,Oracles/assertions,GRPO,Executable correctness + input/full kill,N,Base,Y,Y,Y,Y,abstract
+S33,Two-stage RL test generation (TCS),2026,N,arXiv,Unit tests,Other RL,Soundness + counterexample rewards,N,NR,N,NR,N,Y,abstract
+S34,CHORUS,2026,N,arXiv,Hardware tests,Other RL,Simulator coverage,N,SFT checkpoint; DeepSeek-R1,Y,NR,N,N,abstract
+S35,ExecCritic,2026,N,arXiv,Reproduction/agentic tests,Other RL,Tests separating correct/incorrect patches (frozen tests; fail-closed),N,Base agents; stronger-model tests,Y,NR,Y,Y,full text (prior extraction)
+S36,CoVer (information-gain tests),2026,N,arXiv,Unit tests,GRPO,Information gain vs ground-truth-anchored signal,N,Base,N,NR,Y,Y,abstract
+S37,CovR,2026,N,arXiv,Hardware tests,Other RL,Coverage (simulation),N,SOTA approaches,N,NR,N,N,abstract
+S38,CVeDRL,2026,N,arXiv,Unit tests,Other RL,"Syntax, functionality, branch-coverage and difficulty-aware execution rewards",N,GPT-3.5; SFT/RL verifier baselines,N,NR,N,N,abstract

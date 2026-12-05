@@ -1,0 +1,558 @@
+{
+ "effects": [
+  {
+   "study_id": "S26",
+   "study": "CURE (7B)",
+   "pool": "vs_base",
+   "level": "proxy",
+   "construct": "Test validity",
+   "metric": "Unit-test accuracy (mean of 5 benchmarks)",
+   "unit": "generated test cases per problem (n not reported)",
+   "comparator": "Base Qwen2.5-7B-Instruct",
+   "base": 27.3,
+   "post": 60.0,
+   "rd": 32.699999999999996,
+   "n": "",
+   "n_reported": "N"
+  },
+  {
+   "study_id": "S35",
+   "study": "ExecCritic",
+   "pool": "vs_base",
+   "level": "proxy",
+   "construct": "Test validity",
+   "metric": "Reproduction-test Base-to-Gold success",
+   "unit": "SWE-bench Verified issues",
+   "comparator": "Base Qwen test agent",
+   "base": 22.2,
+   "post": 62.2,
+   "rd": 40.0,
+   "n": "500",
+   "n_reported": "Y",
+   "se_ind": 2.855983193227859,
+   "se_pair": 2.1908902300206643,
+   "ci_ind": [
+    34.40237575666835,
+    45.59762424333165
+   ],
+   "ci_pair": [
+    35.70593402120778,
+    44.294065978792226
+   ]
+  },
+  {
+   "study_id": "S32",
+   "study": "Oracle-conversion GRPO",
+   "pool": "vs_base",
+   "level": "proxy",
+   "construct": "Test validity",
+   "metric": "Full-test correctness",
+   "unit": "TC-Bench evaluation tasks",
+   "comparator": "Base Qwen3.5-9B",
+   "base": 28.59,
+   "post": 42.54,
+   "rd": 13.950000000000001,
+   "n": "142",
+   "n_reported": "Y",
+   "se_ind": 5.620611151672908,
+   "se_pair": 2.907490932251855,
+   "ci_ind": [
+    2.93380448472256,
+    24.96619551527744
+   ],
+   "ci_pair": [
+    8.251422442459926,
+    19.648577557540076
+   ]
+  },
+  {
+   "study_id": "S02",
+   "study": "GRPO-SMu",
+   "pool": "vs_base",
+   "level": "proxy",
+   "construct": "Test validity",
+   "metric": "Golden-RTL test pass rate",
+   "unit": "benchmark designs (n not reported)",
+   "comparator": "Baseline 7B",
+   "base": 15.7,
+   "post": 33.3,
+   "rd": 17.599999999999998,
+   "n": "",
+   "n_reported": "N"
+  },
+  {
+   "study_id": "S05",
+   "study": "R1-Fuzz",
+   "pool": "vs_base",
+   "level": "proxy",
+   "construct": "Input validity (fuzzing)",
+   "metric": "Valid targeted input (pass@1)",
+   "unit": "coverage-slicing questions (n not reported)",
+   "comparator": "Base Qwen2.5-7B",
+   "base": 8.0,
+   "post": 50.0,
+   "rd": 42.0,
+   "n": "",
+   "n_reported": "N"
+  },
+  {
+   "study_id": "S17",
+   "study": "UTRL",
+   "pool": "vs_base",
+   "level": "downstream",
+   "construct": "Fault discrimination",
+   "metric": "Best-of-32 code accuracy using generated tests",
+   "unit": "TACO problems",
+   "comparator": "Base Qwen3-4B",
+   "base": 9.8,
+   "post": 14.899999999999999,
+   "rd": 5.099999999999999,
+   "n": "945",
+   "n_reported": "Y",
+   "se_ind": 1.5090380270873784,
+   "se_pair": 0.7156526602750318,
+   "ci_ind": [
+    2.1423397922777125,
+    8.057660207722286
+   ],
+   "ci_pair": [
+    3.697346549356707,
+    6.502653450643292
+   ]
+  },
+  {
+   "study_id": "S32",
+   "study": "Oracle-conversion GRPO",
+   "pool": "vs_base",
+   "level": "downstream",
+   "construct": "Fault discrimination",
+   "metric": "Effective full kill (mutants detected)",
+   "unit": "TC-Bench evaluation tasks",
+   "comparator": "Base Qwen3.5-9B",
+   "base": 12.23,
+   "post": 14.150000000000002,
+   "rd": 1.9200000000000008,
+   "n": "142",
+   "n_reported": "Y",
+   "se_ind": 4.014239268081619,
+   "se_pair": 1.151586780349643,
+   "ci_ind": [
+    -5.9477644528263225,
+    9.787764452826323
+   ],
+   "ci_pair": [
+    -0.3370686323612069,
+    4.177068632361208
+   ]
+  },
+  {
+   "study_id": "S35",
+   "study": "ExecCritic",
+   "pool": "vs_base",
+   "level": "downstream",
+   "construct": "Task-level quality outcome",
+   "metric": "SWE-bench Verified resolved rate",
+   "unit": "SWE-bench Verified issues",
+   "comparator": "No-test baseline",
+   "base": 61.199999999999996,
+   "post": 72.6,
+   "rd": 11.399999999999999,
+   "n": "500",
+   "n_reported": "Y",
+   "se_ind": 2.954251174155644,
+   "se_pair": 1.4212951839783317,
+   "ci_ind": [
+    5.609774051697207,
+    17.19022594830279
+   ],
+   "ci_pair": [
+    8.614312606029092,
+    14.185687393970905
+   ]
+  },
+  {
+   "study_id": "S24",
+   "study": "Pentest-R1",
+   "pool": "vs_base",
+   "level": "downstream",
+   "construct": "Task-level quality outcome",
+   "metric": "AutoPenBench task success",
+   "unit": "AutoPenBench tasks",
+   "comparator": "Base DeepSeek-R1-Qwen3-8B",
+   "base": 3.0,
+   "post": 24.2,
+   "rd": 21.2,
+   "n": "33",
+   "n_reported": "Y",
+   "se_ind": 8.025263141159202,
+   "se_pair": 7.114986317838587,
+   "ci_ind": [
+    5.470773152801042,
+    36.92922684719896
+   ],
+   "ci_pair": [
+    7.254882956543812,
+    35.14511704345619
+   ]
+  },
+  {
+   "study_id": "S17",
+   "study": "UTRL",
+   "pool": "vs_sft",
+   "level": "downstream",
+   "construct": "Fault discrimination",
+   "metric": "Best-of-32 code accuracy using generated tests",
+   "unit": "TACO problems",
+   "comparator": "SFT Qwen3-4B",
+   "base": 11.7,
+   "post": 14.899999999999999,
+   "rd": 3.2,
+   "n": "945",
+   "n_reported": "Y",
+   "se_ind": 1.5604571301469499,
+   "se_pair": 0.5725280427964728,
+   "ci_ind": [
+    0.1415602013686637,
+    6.258439798631336
+   ],
+   "ci_pair": [
+    2.077865647128454,
+    4.322134352871546
+   ]
+  },
+  {
+   "study_id": "S24",
+   "study": "Pentest-R1",
+   "pool": "vs_sft",
+   "level": "downstream",
+   "construct": "Task-level quality outcome",
+   "metric": "AutoPenBench task success",
+   "unit": "AutoPenBench tasks",
+   "comparator": "SFT checkpoint",
+   "base": 3.0,
+   "post": 24.2,
+   "rd": 21.2,
+   "n": "33",
+   "n_reported": "Y",
+   "se_ind": 8.025263141159202,
+   "se_pair": 7.114986317838587,
+   "ci_ind": [
+    5.470773152801042,
+    36.92922684719896
+   ],
+   "ci_pair": [
+    7.254882956543812,
+    35.14511704345619
+   ]
+  },
+  {
+   "study_id": "S34",
+   "study": "CHORUS",
+   "pool": "vs_sft",
+   "level": "proxy",
+   "construct": "Test validity",
+   "metric": "CVDP-ECov agentic Pass@1",
+   "unit": "benchmark tasks (n not reported)",
+   "comparator": "LLM4Cov SFT checkpoint",
+   "base": 69.2,
+   "post": 85.5,
+   "rd": 16.299999999999994,
+   "n": "",
+   "n_reported": "N"
+  }
+ ],
+ "exploratory_downstream": {
+  "note": "Exploratory; pools two constructs (fault discrimination, task-level outcome); not a primary estimand.",
+  "independent_variance": {
+   "k": 4,
+   "mu": 7.721858475071812,
+   "ci_hksj": [
+    -2.5560611614232887,
+    17.99977811156691
+   ],
+   "ci_dl": [
+    2.290667678151186,
+    13.153049271992439
+   ],
+   "tau2": 17.583801621358102,
+   "tau": 4.193304379765211,
+   "I2": 63.63520905449699,
+   "Q": 8.24973806255578,
+   "pi": [
+    -13.904102717997276,
+    29.3478196681409
+   ]
+  },
+  "paired_min_variance": {
+   "k": 4,
+   "mu": 7.27414573292381,
+   "ci_hksj": [
+    -2.933001977990444,
+    17.481293443838066
+   ],
+   "ci_dl": [
+    2.7291921448961025,
+    11.81909932095152
+   ],
+   "tau2": 16.27738662426965,
+   "tau": 4.03452433680473,
+   "I2": 90.64211101310238,
+   "Q": 32.05851238671912,
+   "pi": [
+    -12.74806621879242,
+    27.29635768464004
+   ]
+  },
+  "studies": [
+   "UTRL",
+   "Oracle-conversion GRPO",
+   "ExecCritic",
+   "Pentest-R1"
+  ],
+  "leave_one_out_independent": {
+   "UTRL": {
+    "mu": 9.829453588836078,
+    "ci_hksj": [
+     -11.709485013942551,
+     31.368392191614706
+    ]
+   },
+   "Oracle-conversion GRPO": {
+    "mu": 9.774553615069953,
+    "ci_hksj": [
+     -6.836826811997126,
+     26.38593404213703
+    ]
+   },
+   "ExecCritic": {
+    "mu": 6.294994763451325,
+    "ci_hksj": [
+     -12.423126393692765,
+     25.013115920595414
+    ]
+   },
+   "Pentest-R1": {
+    "mu": 6.339475933486299,
+    "ci_hksj": [
+     -4.599129044138132,
+     17.27808091111073
+    ]
+   }
+  },
+  "peer_reviewed_only_k": 1,
+  "pentest_cybench_substitution": 6.395466701845316
+ },
+ "construct_cells": {
+  "vs_base | proxy | Test validity": [
+   "CURE (7B)",
+   "ExecCritic",
+   "Oracle-conversion GRPO",
+   "GRPO-SMu"
+  ],
+  "vs_base | proxy | Input validity (fuzzing)": [
+   "R1-Fuzz"
+  ],
+  "vs_base | downstream | Fault discrimination": [
+   "UTRL",
+   "Oracle-conversion GRPO"
+  ],
+  "vs_base | downstream | Task-level quality outcome": [
+   "ExecCritic",
+   "Pentest-R1"
+  ],
+  "vs_sft | downstream | Fault discrimination": [
+   "UTRL"
+  ],
+  "vs_sft | downstream | Task-level quality outcome": [
+   "Pentest-R1"
+  ],
+  "vs_sft | proxy | Test validity": [
+   "CHORUS"
+  ]
+ },
+ "within_study": [
+  {
+   "study": "ExecCritic",
+   "proxy_metric": "Reproduction-test Base-to-Gold success",
+   "proxy_rd": 40.0,
+   "proxy_ci_ind": [
+    34.40237575666835,
+    45.59762424333165
+   ],
+   "downstream_metric": "SWE-bench Verified resolved rate",
+   "downstream_rd": 11.399999999999999,
+   "downstream_ci_ind": [
+    5.609774051697207,
+    17.19022594830279
+   ]
+  },
+  {
+   "study": "Oracle-conversion GRPO",
+   "proxy_metric": "Full-test correctness",
+   "proxy_rd": 13.950000000000001,
+   "proxy_ci_ind": [
+    2.93380448472256,
+    24.96619551527744
+   ],
+   "downstream_metric": "Effective full kill (mutants detected)",
+   "downstream_rd": 1.9200000000000008,
+   "downstream_ci_ind": [
+    -5.9477644528263225,
+    9.787764452826323
+   ]
+  }
+ ],
+ "power": {
+  "assumptions": "two-sided alpha = 0.05, power = 0.80, baseline fault-detection rate 0.50",
+  "independent_z_test_per_arm": {
+   "d=0.05": 1565,
+   "d=0.10": 388
+  },
+  "paired_mcnemar_tasks": {
+   "d=0.05,disc=0.20": 626,
+   "d=0.10,disc=0.20": 155,
+   "d=0.05,disc=0.30": 940,
+   "d=0.10,disc=0.30": 234
+  }
+ },
+ "characteristics": {
+  "k": 37,
+  "subgroup": {
+   "Unit tests": 16,
+   "Hardware tests": 8,
+   "Fuzzing": 3,
+   "Test cases (requirements)": 1,
+   "Penetration testing": 3,
+   "Oracles/assertions": 2,
+   "Test inputs (API)": 1,
+   "Reproduction/agentic tests": 2,
+   "Test inputs (grammar)": 1
+  },
+  "algorithm": {
+   "PPO": 5,
+   "GRPO": 17,
+   "Other RL": 12,
+   "Rejection-sampling FT": 1,
+   "DPO/KTO": 2
+  },
+  "alg_family": {
+   "Policy-gradient RL": 34,
+   "Feedback-filtered SFT": 1,
+   "Offline preference optimisation": 2
+  },
+  "feedback_category": {
+   "Learned RM on automated labels": 3,
+   "Automated verification": 31,
+   "Direct human feedback": 1,
+   "Expert demonstrations": 1,
+   "Not reported": 1
+  },
+  "peer_reviewed": {
+   "Y": 18,
+   "N": 19
+  },
+  "publisher": {
+   "IEEE": 10,
+   "Elsevier": 2,
+   "ACM": 4,
+   "OpenReview": 2,
+   "arXiv": 19
+  },
+  "year": {
+   "2025": 11,
+   "2026": 21,
+   "2024": 5
+  },
+  "paired_absolute": {
+   "N": 26,
+   "Y": 11
+  }
+ },
+ "appraisal": {
+  "A1_same_base_comparator": {
+   "Y": 14,
+   "U": 4,
+   "N": 19
+  },
+  "A2_matched_sft_control": {
+   "N": 20,
+   "U": 11,
+   "Y": 6
+  },
+  "A3_eval_independent_of_reward": {
+   "U": 30,
+   "Y": 7
+  },
+  "A4_leakage_addressed": {
+   "U": 34,
+   "Y": 3
+  },
+  "A5_variance_or_repeated_runs": {
+   "N": 3,
+   "U": 29,
+   "Y": 5
+  },
+  "A6_compute_parity": {
+   "U": 37
+  },
+  "A7_downstream_outcome": {
+   "N": 12,
+   "Y": 24,
+   "U": 1
+  },
+  "A8_reward_gaming_analysis": {
+   "N": 28,
+   "Y": 9
+  },
+  "A9_artefacts_available": {
+   "U": 32,
+   "Y": 5
+  },
+  "A10_peer_reviewed": {
+   "Y": 18,
+   "N": 19
+  }
+ },
+ "appraisal_source": {
+  "abstract": 30,
+  "full text (prior extraction)": 7
+ },
+ "prisma": {
+  "identified": 903,
+  "by_source": {
+   "IEEE": 619,
+   "Scopus": 10,
+   "Springer": 126,
+   "Taylor & Francis": 2,
+   "Wiley": 1,
+   "ACM": 20,
+   "arXiv": 125
+  },
+  "duplicates_removed": 16,
+  "screened": 887,
+  "excluded_stage1_auto": 691,
+  "assessed_ta": 196,
+  "excluded_ta": {
+   "E4": 34,
+   "E7": 26,
+   "E3": 15,
+   "E6": 18,
+   "E5": 39,
+   "E2": 21,
+   "E8": 1,
+   "DUP": 2
+  },
+  "unclear": 3,
+  "included": 37,
+  "fulltext_extracted": 7,
+  "snowball": {
+   "seeds": 37,
+   "new_unique_candidates": 1009,
+   "forwarded_by_concept_screen": 26,
+   "date": "2026-11-29",
+   "seeds_without_reference_list": 12,
+   "seeds_without_citations": 8,
+   "failed_calls": 2
+  }
+ }
+}

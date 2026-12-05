@@ -1,0 +1,13 @@
+study_id,study,comparator_class,metric_level,construct,delta_pp,n,worst_case_lo,worst_case_hi
+S35,ExecCritic,vs_base,proxy,Test validity,40.00,500,32.8,47.2
+S26,CURE (7B),vs_base,proxy,Test validity,32.70,NR,,
+S02,GRPO-SMu,vs_base,proxy,Test validity,17.60,NR,,
+S32,Oracle-conversion GRPO,vs_base,proxy,Test validity,13.95,142,0.3,27.6
+S05,R1-Fuzz,vs_base,proxy,Input validity (fuzzing),42.00,NR,,
+S17,UTRL,vs_base,downstream,Fault discrimination,5.10,945,1.9,8.3
+S32,Oracle-conversion GRPO,vs_base,downstream,Fault discrimination,1.92,142,-6.5,10.4
+S24,Pentest-R1,vs_base,downstream,Task-level quality outcome,21.20,33,4.9,37.5
+S35,ExecCritic,vs_base,downstream,Task-level quality outcome,11.40,500,4.3,18.5
+S24,Pentest-R1,vs_sft,downstream,Task-level quality outcome,21.20,33,4.9,37.5
+S34,CHORUS,vs_sft,proxy,Test validity,16.30,NR,,
+S17,UTRL,vs_sft,downstream,Fault discrimination,3.20,945,-0.1,6.5

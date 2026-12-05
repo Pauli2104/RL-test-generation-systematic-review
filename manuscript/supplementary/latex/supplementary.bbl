@@ -1,0 +1,232 @@
+\begin{thebibliography}{39}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Abdelatty et~al(2026)Abdelatty, Nouh, and Reda}]{s37}
+Abdelatty M, Nouh M, Reda S (2026) {CovR:} {Coverage-Aware} hardware
+  verification via reasoning-guided reinforcement learning. arXiv preprint
+  arXiv:2609.19189, \doi{10.48550/arXiv.2609.19189}
+
+\bibitem[{Abuzeyad and Alshattnawi(2026)}]{s06}
+Abuzeyad DR, Alshattnawi S (2026) A multi-layer human-in-the-loop reinforcement
+  learning framework for improving {LLM}-based test case generation from
+  software requirements. In: {2026 International Conference on Intelligent
+  Systems and Digital Applications (ISDA)}, pp 1--9,
+  \doi{10.1109/isda70544.2026.11606005}
+
+\bibitem[{{Aditi} et~al(2025){Aditi}, Park, Sung, Han, and Ko}]{s28}
+{Aditi}, Park H, Sung S, et~al (2025) {SAGE:Specification-Aware} grammar
+  extraction for automated test case generation with {LLMs}. arXiv preprint
+  arXiv:2506.11081, \doi{10.48550/arXiv.2506.11081}
+
+\bibitem[{Campbell et~al(2020)Campbell, McKenzie, Sowden, Katikireddi, Brennan,
+  Ellis, Hartmann-Boyce, Ryan, Shepperd, Thomas, Welch, and Thomson}]{campbell}
+Campbell M, McKenzie JE, Sowden A, et~al (2020) Synthesis without meta-analysis
+  ({SWiM}) in systematic reviews: reporting guideline. BMJ 368:l6890.
+  \doi{10.1136/bmj.l6890}
+
+\bibitem[{Eom et~al(2024)Eom, Jeong, and Kwon}]{s15}
+Eom J, Jeong S, Kwon T (2024) Fuzzing {JavaScript} interpreters with
+  coverage-guided reinforcement learning for {LLM}-based mutation. In:
+  {Proceedings of the 33rd ACM SIGSOFT International Symposium on Software
+  Testing and Analysis}, pp 1656--1668, \doi{10.1145/3650212.3680389}
+
+\bibitem[{Ginige et~al(2026)Ginige, Marasinghe, Jain, and Seneviratne}]{s29}
+Ginige Y, Marasinghe P, Jain S, et~al (2026) {Pen-Strategist:} {A} reasoning
+  framework for penetration testing strategy formation and analysis. arXiv
+  preprint arXiv:2605.04499, \doi{10.48550/arXiv.2605.04499}
+
+\bibitem[{Guyatt et~al(2008)Guyatt, Oxman, Vist, Kunz, Falck-Ytter,
+  Alonso-Coello, and Sch{\"u}nemann}]{guyatt}
+Guyatt GH, Oxman AD, Vist GE, et~al (2008) {GRADE}: an emerging consensus on
+  rating quality of evidence and strength of recommendations. BMJ
+  336(7650):924--926. \doi{10.1136/bmj.39489.470347.AD}
+
+\bibitem[{Hu et~al(2025)Hu, Xie, and Zhang}]{s18}
+Hu H, Xie X, Zhang Q (2025) {Repair-R1:} {Better} test before repair. arXiv
+  preprint arXiv:2507.22853, \doi{10.48550/arXiv.2507.22853}
+
+\bibitem[{Huang et~al(2026{\natexlab{a}})Huang, Harman, Zhang, Guo, Du, and
+  Ng}]{s31}
+Huang D, Harman M, Zhang JM, et~al (2026{\natexlab{a}}) {Ockhamareto:}
+  {Pareto-Gated} segment-level credit assignment for concise unit-test
+  generation with reinforcement learning. arXiv preprint arXiv:2608.24473,
+  \doi{10.48550/arXiv.2608.24473}
+
+\bibitem[{Huang et~al(2026{\natexlab{b}})Huang, Yu, and Wei}]{s30}
+Huang Y, Yu X, Wei Z (2026{\natexlab{b}}) {ACE:} {Self-Evolving} {LLM} coding
+  framework via adversarial unit test generation and preference optimization.
+  arXiv preprint arXiv:2605.16299, \doi{10.48550/arXiv.2605.16299}
+
+\bibitem[{Kochar et~al(2026)Kochar, Pinckney, Liu, Ho, Deng, Ren, and
+  Khailany}]{s02}
+Kochar DV, Pinckney N, Liu GT, et~al (2026) {GRPO} with state mutations:
+  {Improving} {LLM}-based hardware test plan generation. In: {2026 27th
+  International Symposium on Quality Electronic Design (ISQED)}, pp 1--8,
+  \doi{10.1109/isqed69900.2026.11534750}
+
+\bibitem[{Kong et~al(2025)Kong, Hu, Ge, Li, Li, and Li}]{s24}
+Kong H, Hu D, Ge J, et~al (2025) {Pentest-R1:} {Towards} autonomous penetration
+  testing reasoning optimized via two-stage reinforcement learning. arXiv
+  preprint arXiv:2508.07382, \doi{10.48550/arXiv.2508.07382}
+
+\bibitem[{Kong et~al(2026)Kong, Ge, Liu, Hu, Li, Li, and Wu}]{s11}
+Kong H, Ge J, Liu Z, et~al (2026) From intent to invocation: {A}
+  reasoning-first framework for natural language to penetration testing
+  commands. In: {ICASSP 2026 - 2026 IEEE International Conference on Acoustics,
+  Speech and Signal Processing (ICASSP)}, pp 17677--17681,
+  \doi{10.1109/icassp55912.2026.11464572}
+
+\bibitem[{Lee et~al(2025)Lee, Hwang, and Lee}]{s17}
+Lee D, Hwang C, Lee K (2025) Learning to generate unit test via adversarial
+  reinforcement learning. arXiv preprint arXiv:2508.21107,
+  \doi{10.48550/arXiv.2508.21107}
+
+\bibitem[{Li et~al(2025)Li, Dai, Liu, Li, Wang, Tang, Yu, and Zhang}]{s27}
+Li Q, Dai X, Liu W, et~al (2025) {ATGen:} {Adversarial} reinforcement learning
+  for test case generation. arXiv preprint arXiv:2510.14635,
+  \doi{10.48550/arXiv.2510.14635}
+
+\bibitem[{Li et~al(2026)Li, Wang, and Cui}]{s12}
+Li Z, Wang Z, Cui C (2026) {TriUTest:} {Internalizing} execution feedback for
+  defect-exposing python unit test generation. Neurocomputing 706:135014.
+  \doi{10.1016/j.neucom.2026.135014}
+
+\bibitem[{Liang et~al(2024)Liang, Li, Xiao, Liu, Zhou, Wang, and Li}]{s07}
+Liang H, Li X, Xiao D, et~al (2024) Generative pre-trained transformer-based
+  reinforcement learning for testing web application firewalls. IEEE
+  Transactions on Dependable and Secure Computing 21(1):309--324.
+  \doi{10.1109/tdsc.2023.3252523}
+
+\bibitem[{Liang et~al(2026)Liang, Gan, Ying, Wei, Cui, and Ni}]{s32}
+Liang Y, Gan C, Ying R, et~al (2026) Correct tests are not enough: {Measuring}
+  and training oracle conversion in specification-based test generation. arXiv
+  preprint arXiv:2609.05879, \doi{10.48550/arXiv.2609.05879}
+
+\bibitem[{Lin et~al(2026)Lin, Su, Li, and Qian}]{s05}
+Lin J, Su L, Li J, et~al (2026) Specializing language models for textual
+  fuzzing via reinforcement learning. In: {2026 IEEE Symposium on Security and
+  Privacy (SP)}, pp 3740--3756, \doi{10.1109/sp63933.2026.00184}
+
+\bibitem[{Liu et~al(2025)Liu, Ji, Zhang, Guo, Jaakkola, and Chang}]{s20}
+Liu Y, Ji J, Zhang Y, et~al (2025) {HarnessLLM:} {Automatic} testing harness
+  generation via reinforcement learning. arXiv preprint arXiv:2511.01104,
+  \doi{10.48550/arXiv.2511.01104}
+
+\bibitem[{Nadimi et~al(2025)Nadimi, Filom, Chen, and Zheng}]{s21}
+Nadimi B, Filom K, Chen D, et~al (2025) {TB} or not {TB:} {Coverage-Driven}
+  direct preference optimization for {Verilog} stimulus generation. arXiv
+  preprint arXiv:2511.15767, \doi{10.48550/arXiv.2511.15767}
+
+\bibitem[{Nunez and Najafirad(2026)}]{s36}
+Nunez A, Najafirad P (2026) Information-gain rewards over diversity-pruned
+  tests: {GT}-anchored verifier co-training for reliable code generation. arXiv
+  preprint arXiv:2609.21208, \doi{10.48550/arXiv.2609.21208}
+
+\bibitem[{Park et~al(2025)Park, Park, and Kang}]{s09}
+Park H, Park S, Kang S (2025) Late breaking results: {Fine-Tuning} {LLMs} for
+  test stimuli generation. In: {2025 62nd ACM/IEEE Design Automation Conference
+  (DAC)}, pp 1--2, \doi{10.1109/dac63849.2025.11132967}
+
+\bibitem[{Rostami et~al(2024)Rostami, Chilese, Zeitouni, Kande, Rajendran, and
+  Sadeghi}]{s08}
+Rostami M, Chilese M, Zeitouni S, et~al (2024) Beyond random inputs: {A} novel
+  {ML}-based hardware fuzzing. In: {2024 Design, Automation \& Test in Europe
+  Conference \& Exhibition (DATE)}, pp 1--6,
+  \doi{10.23919/date58400.2024.10546625}
+
+\bibitem[{Schwachhofer et~al(2024)Schwachhofer, Domanski, Becker, Wagner,
+  Sauer, Pflüger, and Polian}]{s03}
+Schwachhofer D, Domanski P, Becker S, et~al (2024) Training large language
+  models for system-level test program generation targeting non-functional
+  properties. In: {2024 IEEE European Test Symposium (ETS)}, pp 1--4,
+  \doi{10.1109/ets61313.2024.10567741}
+
+\bibitem[{Shi et~al(2026)Shi, Guo, Zhang, Zhang, Liu, Zhang, and Guan}]{s38}
+Shi J, Guo P, Zhang M, et~al (2026) {CVeDRL:} an efficient code verifier via
+  difficulty-aware reinforcement learning. arXiv preprint arXiv:2601.22803,
+  \doi{10.48550/arXiv.2601.22803}
+
+\bibitem[{Steenhoek et~al(2025)Steenhoek, Tufano, Sundaresan, and
+  Svyatkovskiy}]{s01}
+Steenhoek B, Tufano M, Sundaresan N, et~al (2025) Reinforcement learning from
+  automatic feedback for high-quality unit test generation. In: {2025 IEEE/ACM
+  International Workshop on Deep Learning for Testing and Testing for Deep
+  Learning (DeepTest)}, pp 37--44, \doi{10.1109/deeptest66595.2025.00011}
+
+\bibitem[{Sun et~al(2026)Sun, Shao, Shi, Xiao, Ma, Xue, Lu, Zhang, Song, Yang,
+  Li, Fang, Fang, Lyu, and Zhu}]{s16}
+Sun X, Shao Z, Shi X, et~al (2026) Enabling black-box {RPC}-{API} testing with
+  multi-agent reinforcement learning and {LLMs:} {An} industry case study. In:
+  {Proceedings of the IEEE/ACM 48th International Conference on Software
+  Engineering: Software Engineering in Practice}, pp 81--93,
+  \doi{10.1145/3786583.3786855}
+
+\bibitem[{Takerngsaksiri et~al(2025)Takerngsaksiri, Charakorn,
+  Tantithamthavorn, and Li}]{s22}
+Takerngsaksiri W, Charakorn R, Tantithamthavorn C, et~al (2025) {PyTester:}
+  {Deep} reinforcement learning for text-to-testcase generation.
+  \textit{Journal of Systems and Software}, \doi{10.1016/j.jss.2025.112381}
+
+\bibitem[{Tao et~al(2026)Tao, Peng, Wang, Wang, Cheng, Yao, Wu, Ge, Li, and
+  Gao}]{s35}
+Tao L, Peng B, Wang H, et~al (2026) {ExecCritic:} {Learn} to test, test to
+  improve for coding agents. arXiv preprint arXiv:2609.09133,
+  \doi{10.48550/arXiv.2609.09133}
+
+\bibitem[{Vasileiou and Makris(2025)}]{s04}
+Vasileiou C, Makris Y (2025) Teaching {Llamas} to test: {A} language-based
+  approach. In: {2025 IEEE International Test Conference (ITC)}, pp 490--493,
+  \doi{10.1109/itc58126.2025.00072}
+
+\bibitem[{Wang et~al(2026{\natexlab{a}})Wang, Yan, Zhou, Lu, Lu, Xiao, Zhuang,
+  and Shen}]{s25}
+Wang A, Yan Y, Zhou N, et~al (2026{\natexlab{a}}) {Code-A1:} {Adversarial}
+  evolving of code {LLM} and test {LLM} via reinforcement learning. arXiv
+  preprint arXiv:2603.15611, \doi{10.48550/arXiv.2603.15611}
+
+\bibitem[{Wang et~al(2026{\natexlab{b}})Wang, Yang, Zhou, Sun, Wang, Lo, and
+  Hao}]{s19}
+Wang G, Yang C, Zhou X, et~al (2026{\natexlab{b}}) {TestDecision:} {Sequential}
+  test suite generation via greedy optimization and reinforcement learning.
+  arXiv preprint arXiv:2604.01799, \doi{10.48550/arXiv.2604.01799}
+
+\bibitem[{Wang et~al(2025)Wang, Yang, Tian, Shen, and Wang}]{s26}
+Wang Y, Yang L, Tian Y, et~al (2025) Co-evolving {LLM} coder and unit tester
+  via reinforcement learning. arXiv preprint arXiv:2506.03136,
+  \doi{10.48550/arXiv.2506.03136}
+
+\bibitem[{Xu et~al(2026)Xu, Zhang, Lyu, Zhang, Wang, Liu, and An}]{s33}
+Xu J, Zhang W, Lyu Z, et~al (2026) Two-stage reinforcement learning for sound
+  and adversarial test generation in code {LLMs}. arXiv preprint
+  arXiv:2609.03955, \doi{10.48550/arXiv.2609.03955}
+
+\bibitem[{Zhang et~al(2026{\natexlab{a}})Zhang, Lu, Wu, Ma, Yu, Ni, Ho, and
+  Zhao}]{s34}
+Zhang H, Lu S, Wu Z, et~al (2026{\natexlab{a}}) {CHORUS:} {Coverage-Guided}
+  agentic {RL} and policy consolidation for testbench stimulus generation.
+  arXiv preprint arXiv:2608.10090, \doi{10.48550/arXiv.2608.10090}
+
+\bibitem[{Zhang et~al(2026{\natexlab{b}})Zhang, Hu, Xia, Cheung, and Li}]{s13}
+Zhang J, Hu X, Xia X, et~al (2026{\natexlab{b}}) Automated unit test generation
+  via chain-of-thought prompt and reinforcement learning from coverage
+  feedback. ACM Transactions on Software Engineering and Methodology
+  35(4):Article 92. \doi{10.1145/3745765}
+
+\bibitem[{Zhou et~al(2026)Zhou, Dong, Ren, Li, Li, Wang, Yu, Sha, and
+  Peng}]{s14}
+Zhou X, Dong Z, Ren M, et~al (2026) {RESTOR:} {Automated} test oracle
+  generation for {RESTful} {APIs} via reinforcement learning. Proceedings of
+  the ACM on Software Engineering 3(ISSTA):Article ISSTA094.
+  \doi{10.1145/3832185}
+
+\bibitem[{Zhu et~al(2026)Zhu, Wang, Ai, and Li}]{s23}
+Zhu S, Wang J, Ai J, et~al (2026) {MIST-RL:} {Mutation-based} incremental suite
+  testing via reinforcement learning. arXiv preprint arXiv:2603.01409,
+  \doi{10.48550/arXiv.2603.01409}
+
+\end{thebibliography}
