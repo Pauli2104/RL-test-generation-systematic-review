@@ -16,13 +16,6 @@ without a pooled estimate. Certainty of evidence was very low for every outcome.
 
 | Path | Contents |
 |---|---|
-| `manuscript/Rewarded_Not_Verified_systematic_review.pdf` | Article |
-| `manuscript/latex/` | LaTeX source (Springer `sn-jnl`), bibliography, search-string appendix, figures (PDF) |
-| `manuscript/figures/` | Figures 1–4 (PNG) |
-| `manuscript/supplementary/` | Supplementary Information (S0–S14) and PRISMA 2020 checklist, with LaTeX source |
-| `analysis/` | Python pipeline and data (see below) |
-| `screening/screening_workbook.xlsx` | Title/abstract, audit, full-text and citation screening ledger with the consistency check and discordance analysis |
-
 ## Data (`analysis/`)
 
 | File | Description |
@@ -76,7 +69,4 @@ Please cite the article (details to be added on publication).
 |---|---|
 | Code: `analysis/*.py` | MIT — see [`LICENSE`](LICENSE) |
 | Data: `analysis/*.csv`, `analysis/*.json`, `analysis/*.txt`, `analysis/*.xlsx`, `analysis/tables/`, `screening/` | CC BY 4.0 — see [`LICENSE-DATA`](LICENSE-DATA) |
-| `manuscript/` (article, supplement, figures) | Not covered by either licence; copyright in the article may transfer to the publisher on acceptance |
-| `sn-jnl.cls`, `sn-basic.bst` | Springer Nature LaTeX template files, distributed under Springer Nature's own terms |
-
 Bibliographic metadata in the record files comes from the searched databases and is shared for reproducibility of the review.
